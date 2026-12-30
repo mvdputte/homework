@@ -41812,6 +41812,22 @@
    "tekst": "A novel about a woman who throws off the yoke of patriarchy to become a witch.",
    "datum": "2025-10-28T15:28:00.000Z",
    "min": 6
+  },
+  "lb622c70d06fe38": {
+   "id": "lb622c70d06fe38",
+   "kaart": "lees",
+   "bronId": "lees:Open Culture",
+   "bron": "Open Culture",
+   "taal": "en",
+   "themas": [
+    "cultuur",
+    "literatuur"
+   ],
+   "titel": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
+   "url": "https://www.openculture.com/2026/12/whats-entering-the-public-domain-in-2027.html",
+   "tekst": "Image by The Center for the Study of the Public Domain at Duke University Boundaries between high and low culture are collapsing. Around the world, high financial abstraction coexists with economic struggle on the ground. War impinges on our consciousness in…",
+   "datum": "2026-12-30T09:00:22.000Z",
+   "min": 11
   }
  },
  "afgekeurd": {
