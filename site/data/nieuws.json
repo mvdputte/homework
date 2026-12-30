@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-30T09:56:00.409Z",
+ "bijgewerkt": "2026-12-30T09:59:16.315Z",
  "artikels": [
   {
    "id": "nd9888b8f7465e1",
@@ -46,17 +46,6 @@
    "vers": true
   },
   {
-   "id": "na274ab0cf52b81",
-   "bron": "Deutsche Welle",
-   "taal": "en",
-   "regio": "Wereld",
-   "titel": "Turkey's Russian S-400s out of country, clearing way for US F-35 deal",
-   "tekst": "Ankara did not specify the Russian weapons systems' new whereabouts. The move could be pave the way for Turkey to buy US-made F-35 fighter jets.",
-   "url": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841",
-   "datum": "2026-12-30T09:01:00.000Z",
-   "vers": true
-  },
-  {
    "id": "ne703219a5bd355",
    "bron": "NOS",
    "taal": "nl",
@@ -65,6 +54,17 @@
    "tekst": "Watersnoodheld Peter Hossfeld is overleden, meldt het Watersnoodmuseum in Ouwerkerk. De radiotechnicus legde tijdens de Watersnoodramp van 1953 met een noodzender als eerste…",
    "url": "https://nos.nl/l/2645845",
    "datum": "2026-12-30T09:41:47.000Z",
+   "vers": true
+  },
+  {
+   "id": "na274ab0cf52b81",
+   "bron": "Deutsche Welle",
+   "taal": "en",
+   "regio": "Wereld",
+   "titel": "Turkey's Russian S-400s out of country, clearing way for US F-35 deal",
+   "tekst": "Ankara did not specify the Russian weapons systems' new whereabouts. The move could be pave the way for Turkey to buy US-made F-35 fighter jets.",
+   "url": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841",
+   "datum": "2026-12-30T09:01:00.000Z",
    "vers": true
   },
   {
