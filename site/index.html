@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hot Girl Homework</title>
+<meta name="apple-mobile-web-app-title" content="Homework">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFFDF9">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://i.ytimg.com data: blob:; frame-src https://www.youtube-nocookie.com; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="iconen/icoon-180.png">
+<link rel="icon" href="iconen/icoon-192.png">
+<link rel="preload" href="lettertypes/bodoni.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main class="app">
+  <div id="scherm-vandaag">
+    <div class="merk"><b id="naam">Hot Girl Homework</b><span id="datum"></span></div>
+    <section class="kop">
+      <div><h1>Je huiswerk voor vandaag</h1><p>Het thema is <em id="thema"></em></p></div>
+      <div id="dagicoon"></div>
+    </section>
+    <ul class="week" id="week" aria-label="De voorbije zeven dagen"></ul>
+    <p class="reeks" id="reeks"></p>
+    <p class="bericht" id="bericht" role="status" hidden></p>
+    <div id="kaarten"></div>
+    <p class="advies" id="advies" hidden>Dit is geen financieel advies.</p>
+    <div class="slot" id="slot" role="status"><p>Klaar! Brains én looks.</p></div>
+    <section class="notitie">
+      <label for="n">Wat neem ik hieruit mee?</label>
+      <textarea id="n" maxlength="5000" placeholder="Schrijf het hier op"></textarea>
+      <small>Je notities blijven op je eigen toestel.</small>
+    </section>
+  </div>
+  <div id="scherm-schrift" class="schrift" hidden>
+    <h1>Mijn schriftje</h1>
+    <h2>Bewaard</h2>
+    <ul class="lijst" id="bewaard"></ul>
+    <h2>Voorbije dagen</h2>
+    <ul class="lijst dagen" id="dagen"></ul>
+    <h2>Back-up</h2>
+    <p>Alles staat alleen op dit toestel. Maak af en toe een back-up, zeker voor je van gsm verandert.</p>
+    <div class="knoppen"><button class="knop vol" id="export">Exporteren</button><label class="knop">Importeren<input type="file" id="import" accept="application/json,.json"></label></div>
+  </div>
+</main>
+<nav><div><button data-s="vandaag" aria-current>Vandaag</button><button data-s="schrift">Mijn schriftje</button></div></nav>
+<div class="melding" id="melding" role="status"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
