@@ -144,9 +144,9 @@ async function leesBron(b, wachtrij) {
   if (b.type === 'youtube') { const c = b.url.match(/channel_id=UC([\w-]{22})/)?.[1]; if (c) urls = ['UULF', 'UULP'].map(x => `https://www.youtube.com/feeds/videos.xml?playlist_id=${x}${c}`); }
   let rij = [];
   if (b.archief && !((voorraad.overzichten ??= {})[b.url] && verschil(datumBE(), voorraad.overzichten[b.url]) < 60)) { urls.push(...[2, 3, 4, 5].map(n => b.url + '?paged=' + n)); voorraad.overzichten[b.url] = datumBE(); }
-  for (const u of urls) rij.push(...leesFeed((await haal(u, { pogingen: 2, tijd: 40000 })).tekst));
+  let laatsteStatus = 0; for (const u of urls) { const x = await haal(u, { pogingen: 2, tijd: 40000 }); laatsteStatus = x.status; rij.push(...leesFeed(x.tekst)); }
   if (!rij.length && b.type === 'youtube') rij = leesFeed((await haal(b.url, { pogingen: 2 })).tekst);
-  if (!rij.length) { verslag.fouten.push(bronId(b)); return; }
+  if (!rij.length) { verslag.fouten.push(`${bronId(b)} [${laatsteStatus}]`); return; }
   if (b.type === 'youtube') { await leesVideos(b, rij.filter(r => !/\/shorts\//.test(r.url) && !/#shorts?\b/i.test(r.titel) && videoId(r.url))); return; }
   if (b.type === 'podcast') {
     // nieuwste afleveringen plus een vaste greep uit het archief
@@ -186,7 +186,7 @@ async function leeft(it) {
   if (opt.simuleer) return true;
   if (it.kaart === 'luister') return true; // opent via Spotify zoeken
   if (it.kaart === 'kijk') { const r = await haal(`https://www.youtube.com/oembed?format=json&url=${encodeURIComponent(it.url)}`, { pogingen: 1 }); return r.status === 200 ? true : r.status >= 400 && r.status < 500 && r.status !== 429 ? false : null; }
-  const r = await haal(it.url, { pogingen: 1 }); if (r.status === 200) return !betaald(r.tekst); return r.status === 404 || r.status === 410 ? false : null;
+  const r = await haal(it.url, { pogingen: 1 }); if (r.status === 200) return !betaald(r.tekst); return r.status === 404 || r.status === 410 ? false : [403, 429].includes(r.status) && it.min ? true : null;
 }
 
 /* ---------- menu's samenstellen ---------- */
