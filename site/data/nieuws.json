@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-30T09:59:16.315Z",
+ "bijgewerkt": "2026-12-30T11:51:32.515Z",
  "artikels": [
   {
    "id": "nd9888b8f7465e1",
@@ -18,20 +18,20 @@
    "taal": "en",
    "regio": "Wereld",
    "titel": "Trump says US talking to Cuba 'on daily basis' after strikes",
-   "tekst": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
+   "tekst": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
    "datum": "2026-12-30T07:34:28.000Z",
    "vers": true
   },
   {
-   "id": "n21a34358881849",
-   "bron": "Al Jazeera",
+   "id": "na58eb75672ada1",
+   "bron": "Deutsche Welle",
    "taal": "en",
    "regio": "Wereld",
-   "titel": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-   "tekst": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day",
-   "datum": "2026-12-30T09:16:55.000Z",
+   "titel": "Germany news: Most expect far-right AfD support to grow",
+   "tekst": "Almost two-thirds of adults in Germany expect the far-right AfD to gain further ground in national polls in 2027. A separate survey points to a busy New Year's Eve for mobile…",
+   "url": "https://www.dw.com/en/germany-news-most-expect-far-right-afd-support-to-grow/live-80319715",
+   "datum": "2026-12-30T11:38:00.000Z",
    "vers": true
   },
   {
@@ -46,25 +46,25 @@
    "vers": true
   },
   {
-   "id": "ne703219a5bd355",
-   "bron": "NOS",
-   "taal": "nl",
-   "regio": "Nederland",
-   "titel": "Watersnoodheld Peter Hossfeld (100), die met noodzender hulp inschakelde, overleden",
-   "tekst": "Watersnoodheld Peter Hossfeld is overleden, meldt het Watersnoodmuseum in Ouwerkerk. De radiotechnicus legde tijdens de Watersnoodramp van 1953 met een noodzender als eerste…",
-   "url": "https://nos.nl/l/2645845",
-   "datum": "2026-12-30T09:41:47.000Z",
+   "id": "n0e116ff05427e8",
+   "bron": "Al Jazeera",
+   "taal": "en",
+   "regio": "Wereld",
+   "titel": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
+   "tekst": "Kataib Hezbollah reports 'positive outcomes' but has not agreed to disarm, as Baghdad targets June 30 deadline.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group",
+   "datum": "2026-12-30T11:28:25.000Z",
    "vers": true
   },
   {
-   "id": "na274ab0cf52b81",
-   "bron": "Deutsche Welle",
-   "taal": "en",
-   "regio": "Wereld",
-   "titel": "Turkey's Russian S-400s out of country, clearing way for US F-35 deal",
-   "tekst": "Ankara did not specify the Russian weapons systems' new whereabouts. The move could be pave the way for Turkey to buy US-made F-35 fighter jets.",
-   "url": "https://www.dw.com/en/turkey-s-russian-s-400s-out-of-country-clearing-way-for-us-f-35-deal/a-80318841",
-   "datum": "2026-12-30T09:01:00.000Z",
+   "id": "n9f5b9203013ddd",
+   "bron": "NOS",
+   "taal": "nl",
+   "regio": "Nederland",
+   "titel": "Justitie in Emiraten klaagt copiloot Flydubai aan voor kaping en terreur",
+   "tekst": "De copiloot die eind september een vliegtuig van Flydubai van Dubai naar Tel Aviv wilde laten neerstorten, is aangeklaagd voor vliegtuigkaping, poging tot moord en het promoten…",
+   "url": "https://nos.nl/l/2645866",
+   "datum": "2026-12-30T11:36:07.000Z",
    "vers": true
   },
   {
@@ -79,14 +79,14 @@
    "vers": true
   },
   {
-   "id": "na12a7286fe5cbc",
+   "id": "na46985a4d2f212",
    "bron": "Bruzz",
    "taal": "nl",
    "regio": "België",
-   "titel": "Hoe goed volgde jij het nieuws in 2026? Doe de eindejaarsquiz!",
-   "tekst": "Test je kennis over de Brusselse actualiteit met de grote BRUZZ eindejaarsquiz.",
-   "url": "https://www.bruzz.be/actua/samenleving/hoe-goed-volgde-jij-het-nieuws-2026-doe-de-eindejaarsquiz-2026-12-30",
-   "datum": "2026-12-30T09:28:55.000Z",
+   "titel": "Tickets MIVB vanaf 1 februari 2027 duurder, jongerenabonnement blijft 12 euro",
+   "tekst": "De Brusselse reiziger betaalt vanaf 1 februari 2027 opnieuw meer voor een rit met de MIVB. Zowel individuele tickets als maand- en jaarabonnementen worden duurder.",
+   "url": "https://www.bruzz.be/actua/mobiliteit/tickets-mivb-vanaf-1-februari-2027-duurder-jongerenabonnement-blijft-12-euro-2026-12-30",
+   "datum": "2026-12-30T11:16:45.000Z",
    "vers": true
   }
  ],

@@ -41828,6 +41828,51 @@
    "tekst": "Image by The Center for the Study of the Public Domain at Duke University Boundaries between high and low culture are collapsing. Around the world, high financial abstraction coexists with economic struggle on the ground. War impinges on our consciousness in…",
    "datum": "2026-12-30T09:00:22.000Z",
    "min": 11
+  },
+  "l0bad2be375d2f8": {
+   "id": "l0bad2be375d2f8",
+   "kaart": "luister",
+   "bronId": "luister:Marketing Brew Weekly",
+   "bron": "Marketing Brew Weekly",
+   "taal": "en",
+   "themas": [
+    "marketing"
+   ],
+   "titel": "Partnerships & Puppets: Liberty Mutual’s CMO Explains Their Strategy",
+   "url": "",
+   "tekst": "What better way to close out the year than hearing about Liberty Biberty’s creation? At our Marketing Brew Summit this year, Alyssa Meyers spoke with the CMO of Liberty Mutual Insurance, Jenna Lebel, who let us into the insurance company’s strategy. From that…",
+   "datum": "2026-12-30T11:00:00.000Z",
+   "min": 27
+  },
+  "l72acf2bd84a36f": {
+   "id": "l72acf2bd84a36f",
+   "kaart": "luister",
+   "bronId": "luister:The Global Story",
+   "bron": "The Global Story",
+   "taal": "en",
+   "themas": [
+    "maatschappij"
+   ],
+   "titel": "What are UFO hunters really searching for?",
+   "url": "https://www.bbc.co.uk/programmes/p0pwdj5m",
+   "tekst": "We are away for Christmas, so this is a repeat of a previous episode. Donald Trump has promised to release government files on UFOs and Unidentified Aerial Phenomena, telling a crowd at Turning Point USA this month, “ we found many very interesting…",
+   "datum": "2026-12-30T10:00:00.000Z",
+   "min": 27
+  },
+  "led44b893537913": {
+   "id": "led44b893537913",
+   "kaart": "lees",
+   "bronId": "lees:Big Think",
+   "bron": "Big Think",
+   "taal": "en",
+   "themas": [
+    "maatschappij"
+   ],
+   "titel": "AI is making everything sound the same",
+   "url": "https://bigthink.com/history-society/ai-is-making-everything-sound-the-same/",
+   "tekst": "The independent music streaming site Deezer uses its own AI detection technology to screen every song uploaded. On a busy day in June, it reported receiving about 90,000 tracks that no human wrote, played, or sang — more than half of all music uploaded. It…",
+   "datum": "2026-12-26T17:00:00.000Z",
+   "min": 13
   }
  },
  "afgekeurd": {
@@ -42678,7 +42723,8 @@
   "ldb1246c6f29fd0": "2026-12-30",
   "lf2d3b1f541eb2a": "2026-12-30",
   "l11d7e16df59626": "2026-12-30",
-  "lc9e6a64b6a2399": "2026-12-30"
+  "lc9e6a64b6a2399": "2026-12-30",
+  "l8110ff9b3a9fd2": "2026-12-30"
  },
  "gebruikt": {
   "kb78269e5d68357": {
