@@ -41873,6 +41873,51 @@
    "tekst": "The independent music streaming site Deezer uses its own AI detection technology to screen every song uploaded. On a busy day in June, it reported receiving about 90,000 tracks that no human wrote, played, or sang — more than half of all music uploaded. It…",
    "datum": "2026-12-26T17:00:00.000Z",
    "min": 13
+  },
+  "l108332e2f84654": {
+   "id": "l108332e2f84654",
+   "kaart": "lees",
+   "bronId": "lees:JSTOR Daily",
+   "bron": "JSTOR Daily",
+   "taal": "en",
+   "themas": [
+    "cultuur"
+   ],
+   "titel": "Why Medieval Christians Celebrated Christ’s Circumcision",
+   "url": "https://daily.jstor.org/why-medieval-christians-celebrated-christs-circumcision/",
+   "tekst": "An often-overlooked religious feast sheds light on the theological significance of the Holy Prepuce, one of Europe’s most unusual relics. The post Why Medieval Christians Celebrated Christ’s Circumcision appeared first on JSTOR Daily .",
+   "datum": "2026-12-30T14:33:00.000Z",
+   "min": 5
+  },
+  "l7128718bd73720": {
+   "id": "l7128718bd73720",
+   "kaart": "lees",
+   "bronId": "lees:Growth Unhinged",
+   "bron": "Growth Unhinged",
+   "taal": "en",
+   "themas": [
+    "marketing"
+   ],
+   "titel": "The growth tactics that defined 2026",
+   "url": "https://www.growthunhinged.com/p/the-growth-tactics-that-defined-2026",
+   "tekst": "And what to expect in 2027",
+   "datum": "2026-12-30T11:58:56.000Z",
+   "min": 11
+  },
+  "l441504d77590ad": {
+   "id": "l441504d77590ad",
+   "kaart": "lees",
+   "bronId": "lees:Greater Good Magazine",
+   "bron": "Greater Good Magazine",
+   "taal": "en",
+   "themas": [
+    "mindset"
+   ],
+   "titel": "Ten Inspiring Signs of Progress from 2026",
+   "url": "https://greatergood.berkeley.edu/article/item/ten_inspiring_signs_of_progress_from_2026",
+   "tekst": "Conflict. Crisis. Scandal. Given what appears on our TVs and newsfeeds, it might not feel like 2026 was a year in which much progress occurred. But, on the contrary, this year gave us some of the most exciting developments of the decade. Here are the top 10,…",
+   "datum": "2026-12-30T13:38:00.000Z",
+   "min": 7
   }
  },
  "afgekeurd": {
@@ -42724,7 +42769,8 @@
   "lf2d3b1f541eb2a": "2026-12-30",
   "l11d7e16df59626": "2026-12-30",
   "lc9e6a64b6a2399": "2026-12-30",
-  "l8110ff9b3a9fd2": "2026-12-30"
+  "l8110ff9b3a9fd2": "2026-12-30",
+  "l770d70df5cd170": "2026-12-30"
  },
  "gebruikt": {
   "kb78269e5d68357": {
