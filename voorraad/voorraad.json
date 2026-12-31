@@ -42054,6 +42054,21 @@
    "tekst": "it’s 2027, go make a fool of yourself",
    "datum": "2026-12-31T09:24:29.000Z",
    "min": 15
+  },
+  "l93cc79e98dccaf": {
+   "id": "l93cc79e98dccaf",
+   "kaart": "luister",
+   "bronId": "luister:Think Fast Talk Smart",
+   "bron": "Think Fast Talk Smart",
+   "taal": "en",
+   "themas": [
+    "mindset"
+   ],
+   "titel": "354. Rethinks: Finding Positive in Negative Emotions",
+   "url": "https://www.fastersmarter.io/354-rethinks-finding-positive-in-negative-emotions/",
+   "tekst": "“One of the main forms of communication we have is to ourself, inside our head. And for many of us, it's a really negative form of communication.” There's no one-size-fits-all approach to happiness, but according to Yale psychology professor Laurie Santos ,…",
+   "datum": "2026-12-31T14:00:00.000Z",
+   "min": 29
   }
  },
  "afgekeurd": {
@@ -42915,7 +42930,8 @@
   "l3e44a71fc7f63f": "2026-12-31",
   "ldcc8a79edd081e": "2026-12-31",
   "l4bd57a51c379eb": "2026-12-31",
-  "l18da7cfda98cb7": "2026-12-31"
+  "l18da7cfda98cb7": "2026-12-31",
+  "l20a4e9b6533485": "2026-12-31"
  },
  "gebruikt": {
   "kb78269e5d68357": {
