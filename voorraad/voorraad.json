@@ -30991,21 +30991,6 @@
    "datum": "",
    "min": 6
   },
-  "k6579ded1348450": {
-   "id": "k6579ded1348450",
-   "kaart": "kijk",
-   "bronId": "kijk:Vox",
-   "bron": "Vox",
-   "taal": "en",
-   "themas": [
-    "romantiseren"
-   ],
-   "titel": "Are headphones destroying our hearing?",
-   "url": "https://www.youtube.com/watch?v=TXk8CoMdxD8",
-   "tekst": "",
-   "datum": "",
-   "min": 7
-  },
   "k41aba23c43098d": {
    "id": "k41aba23c43098d",
    "kaart": "kijk",
@@ -41480,21 +41465,6 @@
    "datum": "2026-12-29T16:00:38.000Z",
    "min": 12
   },
-  "kbb0f03d2fb3c8b": {
-   "id": "kbb0f03d2fb3c8b",
-   "kaart": "kijk",
-   "bronId": "kijk:TED",
-   "bron": "TED",
-   "taal": "en",
-   "themas": [
-    "maatschappij"
-   ],
-   "titel": "AI Broke Cybersecurity — Can It Fix It? | Mikko Hypponen | TED",
-   "url": "https://www.youtube.com/watch?v=AwqbYqltMbI",
-   "tekst": "",
-   "datum": "",
-   "min": 13
-  },
   "k407b5d634575f9": {
    "id": "k407b5d634575f9",
    "kaart": "kijk",
@@ -41934,6 +41904,126 @@
    "tekst": "After years of rapid growth, the cookie store chain has been having some tough times. This video identifies some of the reasons behind the struggles. To submit ideas and vote on future topics:  Patreon:  Twitter:  A very special thanks to this wonderful group…",
    "datum": "2026-12-30T19:00:03.000Z",
    "min": 11
+  },
+  "l5a09ed90d4044e": {
+   "id": "l5a09ed90d4044e",
+   "kaart": "lees",
+   "bronId": "lees:Hot Girls Save Money",
+   "bron": "Hot Girls Save Money",
+   "taal": "en",
+   "themas": [
+    "geld"
+   ],
+   "titel": "What I’m Leaving Behind and Building on in 2027",
+   "url": "https://hotgirlssavemoney.substack.com/p/what-im-leaving-behind-and-building",
+   "tekst": "From Fire Horse to Fire Goat: Celebrating Our Progress and Setting New Intentions",
+   "datum": "2026-12-30T19:01:23.000Z",
+   "min": 12
+  },
+  "l8b07a76182c9e4": {
+   "id": "l8b07a76182c9e4",
+   "kaart": "lees",
+   "bronId": "lees:How To Be Feminine",
+   "bron": "How To Be Feminine",
+   "taal": "en",
+   "themas": [
+    "mindset"
+   ],
+   "titel": "How to Kill the Man Inside Your Head",
+   "url": "https://howtobefeminine.substack.com/p/how-to-kill-the-man-inside-your-head-d72",
+   "tekst": "A feminist's guide to unlearning internalised misogyny. Subject: the man inside your head",
+   "datum": "2026-12-30T09:25:15.000Z",
+   "min": 7
+  },
+  "ka34409c745676d": {
+   "id": "ka34409c745676d",
+   "kaart": "kijk",
+   "bronId": "kijk:WIRED",
+   "bron": "WIRED",
+   "taal": "en",
+   "themas": [
+    "maatschappij"
+   ],
+   "titel": "Presidential Historian Answers US Election Questions",
+   "url": "https://www.youtube.com/watch?v=a1rdU67lvtM",
+   "tekst": "",
+   "datum": "",
+   "min": 15
+  },
+  "k1e79ed9329c396": {
+   "id": "k1e79ed9329c396",
+   "kaart": "kijk",
+   "bronId": "kijk:Economics Explained",
+   "bron": "Economics Explained",
+   "taal": "en",
+   "themas": [
+    "geld"
+   ],
+   "titel": "Is 2027 the End of the Trade Wars?",
+   "url": "https://www.youtube.com/watch?v=qEgIva8B2OA",
+   "tekst": "Use  to get up to $1,000 in Nvidia shares with a qualifying deposit + up to 8.1% APY for 2 months. Promo 8.1% APY (as of 12/01/26) is for new users only. 3.35% Base Rate + 4.75% Booster. 📫 95,000+ read our free newsletter that has weekly original stories…",
+   "datum": "2026-12-30T15:55:28.000Z",
+   "min": 14
+  },
+  "lbf096070ef6e63": {
+   "id": "lbf096070ef6e63",
+   "kaart": "lees",
+   "bronId": "lees:Rich Girls Soft Lives",
+   "bron": "Rich Girls Soft Lives",
+   "taal": "en",
+   "themas": [
+    "romantiseren"
+   ],
+   "titel": "Beauty is a currency only the rich pretend doesn't matter",
+   "url": "https://richgirlssoftlives.substack.com/p/beauty-is-a-currency-only-the-rich",
+   "tekst": "On pretty privilege, the art of presentation, and why ambitious women should stop apologizing for caring about beauty",
+   "datum": "2026-12-30T15:36:46.000Z",
+   "min": 9
+  },
+  "kd2c4d66ff38661": {
+   "id": "kd2c4d66ff38661",
+   "kaart": "kijk",
+   "bronId": "kijk:Listening In",
+   "bron": "Listening In",
+   "taal": "en",
+   "themas": [
+    "literatuur"
+   ],
+   "titel": "Titanic’s music is completely over the top, and it’s perfect",
+   "url": "https://www.youtube.com/watch?v=iDzhg_Uo17w",
+   "tekst": "Pre-order my new book! UK:  US:  Europe:  More info:  ▶ Support my channel:  ▶ Subscribe:  ____________________ ▶ Website:  ▶ X:",
+   "datum": "2025-03-23T16:00:48.000Z",
+   "min": 11
+  },
+  "k411e255c0a9eda": {
+   "id": "k411e255c0a9eda",
+   "kaart": "kijk",
+   "bronId": "kijk:Vox",
+   "bron": "Vox",
+   "taal": "en",
+   "themas": [
+    "maatschappij"
+   ],
+   "titel": "2026, in 7 minutes",
+   "url": "https://www.youtube.com/watch?v=DFJ19MOl9Wk",
+   "tekst": "2026 was marked by AI showstopper moments. From AI bots having lively conversations on Moltbook to OpenAI agents hacking Hugging Face to the Congressional hearings for NVIDIA CEO Jensen Huang, artificial intelligence has found ways to both surprise us and…",
+   "datum": "2026-12-30T17:08:44.000Z",
+   "min": 8
+  },
+  "k9e6c7e39863610": {
+   "id": "k9e6c7e39863610",
+   "kaart": "kijk",
+   "bronId": "kijk:TED",
+   "bron": "TED",
+   "taal": "en",
+   "themas": [
+    "maatschappij"
+   ],
+   "titel": "I Invented a Philosopher with AI. Critics Loved Him | Andrea Colamedici | TED",
+   "url": "https://www.youtube.com/watch?v=Wm_ty0r23iU",
+   "tekst": "In 2025, Italian publisher Andrea Colamedici released a book by a little-known philosopher from Hong Kong. Critics praised it, newspapers interviewed its author and some called it the book of the year. There was just one catch: the author didn't exist.…",
+   "datum": "2026-12-30T16:00:27.000Z",
+   "min": 14
   }
  },
  "afgekeurd": {
@@ -42787,7 +42877,10 @@
   "lc9e6a64b6a2399": "2026-12-30",
   "l8110ff9b3a9fd2": "2026-12-30",
   "l770d70df5cd170": "2026-12-30",
-  "k23e8ca13aeda17": "2026-12-31"
+  "k23e8ca13aeda17": "2026-12-31",
+  "lc57091708b95cd": "2026-12-31",
+  "l79f7df65e5b5d1": "2026-12-31",
+  "lcf618382698605": "2026-12-31"
  },
  "gebruikt": {
   "kb78269e5d68357": {
@@ -43393,31 +43486,31 @@
   "https://electricliterature.com/feed/": "2026-12-28",
   "UCScIJQ7OlsoA6tPEZCR1kcw": "2026-12-28",
   "UC_ugkuJa4ooE9SvHg6yIkKQ": "2026-12-28",
-  "UCJkMlOu7faDgqh4PfzbpLdg": "2026-12-30",
-  "UCwS7tk2pxX_PZQ5NtmnHgTA": "2026-12-30",
+  "UCJkMlOu7faDgqh4PfzbpLdg": "2026-12-31",
+  "UCwS7tk2pxX_PZQ5NtmnHgTA": "2026-12-31",
   "PLwg4AG1KkgLwv68sdgTCCK8F8OjhSjbMl": "2026-12-28",
   "PLwg4AG1KkgLwP5FuUIiVEy-ILMD23AN1v": "2026-12-28",
-  "UCftwRNsjfRo08xYE31tkiyw": "2026-12-30",
-  "UC-eegKVWEgBCa4OzjnK_PtA": "2026-12-30",
-  "UCFCEuCsyWP0YkP3CZ3Mr01Q": "2026-12-30",
-  "UCEBb1b_L6zDS3xTUrIALZOw": "2026-12-30",
-  "UCSPYNpQ2fHv9HJ-q6MIMaPw": "2026-12-30",
-  "UCXkNod_JcH7PleOjwK_8rYQ": "2026-12-30",
+  "UCftwRNsjfRo08xYE31tkiyw": "2026-12-31",
+  "UC-eegKVWEgBCa4OzjnK_PtA": "2026-12-31",
+  "UCFCEuCsyWP0YkP3CZ3Mr01Q": "2026-12-31",
+  "UCEBb1b_L6zDS3xTUrIALZOw": "2026-12-31",
+  "UCSPYNpQ2fHv9HJ-q6MIMaPw": "2026-12-31",
+  "UCXkNod_JcH7PleOjwK_8rYQ": "2026-12-31",
   "PLvNzkdF9bE1nr8e_gYr4RnEsR4aLBNYWg": "2026-12-28",
-  "UCiawGYzxoZSPDLReSFETqeQ": "2026-12-30",
+  "UCiawGYzxoZSPDLReSFETqeQ": "2026-12-31",
   "PLvNzkdF9bE1kHdlEdNPNcBMg4z0JHCFa-": "2026-12-28",
   "PLvNzkdF9bE1neFSKbEC8lgK9QlTF3r466": "2026-12-28",
-  "UCz2iUx-Imr6HgDC3zAFpjOw": "2026-12-30",
-  "UChz6WQKErGIiqcvy4ne0oUg": "2026-12-30",
-  "UCJ24N4O0bP7LGLBDvye7oCA": "2026-12-30",
-  "UCrdWRLq10OHuy7HmSckV3Vg": "2026-12-30",
-  "UCvcEBQ0K3UsQ8bzWKHKQmbw": "2026-12-30",
+  "UCz2iUx-Imr6HgDC3zAFpjOw": "2026-12-31",
+  "UChz6WQKErGIiqcvy4ne0oUg": "2026-12-31",
+  "UCJ24N4O0bP7LGLBDvye7oCA": "2026-12-31",
+  "UCrdWRLq10OHuy7HmSckV3Vg": "2026-12-31",
+  "UCvcEBQ0K3UsQ8bzWKHKQmbw": "2026-12-31",
   "UCkCGANrihzExmu9QiqZpPlQ": "2026-12-31",
-  "UCZ4AMrDcNrfy3X6nsU8-rPg": "2026-12-30",
-  "UCDXTQ8nWmx_EhZ2v-kp7QxA": "2026-12-30",
-  "UCL8w_A8p8P1HWI3k6PR5Z6w": "2026-12-30",
-  "UCLXo7UDZvByw2ixzpQCufnA": "2026-12-30",
-  "UCsooa4yRKGN_zEE8iknghZA": "2026-12-30",
+  "UCZ4AMrDcNrfy3X6nsU8-rPg": "2026-12-31",
+  "UCDXTQ8nWmx_EhZ2v-kp7QxA": "2026-12-31",
+  "UCL8w_A8p8P1HWI3k6PR5Z6w": "2026-12-31",
+  "UCLXo7UDZvByw2ixzpQCufnA": "2026-12-31",
+  "UCsooa4yRKGN_zEE8iknghZA": "2026-12-31",
   "PLJ8cMiYb3G5fR2kt0L4Nihvel4pEDw9od": "2026-12-28",
   "PLUFqSoVs7Hmg": "2026-12-28",
   "PLJicmE8fK0EgaT9PaLkW977tUpmUXtnAa": "2026-12-28",
@@ -43427,24 +43520,24 @@
   "PLJicmE8fK0EiNFLhSxeXVEo5eOdJ6QM8U": "2026-12-28",
   "PLJ8cMiYb3G5cOIKx13ZmhoruAAF83lP74": "2026-12-28",
   "PLJicmE8fK0Ege5CYPbAS4QlvZQw7hbm5C": "2026-12-28",
-  "UC3R-xanNgtoa8b7gpVexVlA": "2026-12-30",
+  "UC3R-xanNgtoa8b7gpVexVlA": "2026-12-31",
   "PLugP0T-YRCWKteOJWMWuA--de3botG0rp": "2026-12-28",
   "PLugP0T-YRCWLGqhdXpZZhuppt3V7kwaxY": "2026-12-28",
-  "UCGwuxdEeCf0TIA2RbPOj-8g": "2026-12-30",
-  "UC7IcJI8PUf5Z3zKxnZvTBog": "2026-12-30",
+  "UCGwuxdEeCf0TIA2RbPOj-8g": "2026-12-31",
+  "UC7IcJI8PUf5Z3zKxnZvTBog": "2026-12-31",
   "PLwxNMb28Xmpfv2COuuJaKzy6E2n8nSMdi": "2026-12-28",
-  "UCU_W0oE_ock8bWKjALiGs8Q": "2026-12-30",
+  "UCU_W0oE_ock8bWKjALiGs8Q": "2026-12-31",
   "PLwxNMb28Xmpfv8ez3ItKS1Ti3T8o6f7Yy": "2026-12-28",
   "PLwxNMb28Xmpcp7jXVszdNruKUtHZ2zuZb": "2026-12-28",
   "PLwxNMb28XmpeypJMHfNbJ4RAFkRtmAN3P": "2026-12-28",
   "PLwxNMb28XmpeuwUhM0OT338_T5XTtJJok": "2026-12-28",
   "PLwxNMb28XmpcoeCDO0VnGUavcLUFiNcAI": "2026-12-28",
-  "UC9K9Wnz6t4cLnCdTzAVrXqQ": "2026-12-30",
+  "UC9K9Wnz6t4cLnCdTzAVrXqQ": "2026-12-31",
   "PLwxNMb28XmpckOvZZ_AZjD7WM2p9-6NBv": "2026-12-28",
-  "UCWo4IA01TXzBeGJJKWHOG9g": "2026-12-30",
-  "UCbzVRTkX3bzNZuBd9In4XyA": "2026-12-30",
-  "UCAuUUnT6oDeKwE6v1NGQxug": "2026-12-30",
-  "UC-b3c7kxa5vU-bnmaROgvog": "2026-12-30",
+  "UCWo4IA01TXzBeGJJKWHOG9g": "2026-12-31",
+  "UCbzVRTkX3bzNZuBd9In4XyA": "2026-12-31",
+  "UCAuUUnT6oDeKwE6v1NGQxug": "2026-12-31",
+  "UC-b3c7kxa5vU-bnmaROgvog": "2026-12-31",
   "PLe3qqz7JaEDM": "2026-12-28",
   "PLKJjVXNti6ec": "2026-12-28",
   "PLPYrNLXYr0us": "2026-12-28",
@@ -43452,7 +43545,7 @@
   "PLWuVudu7AcoM": "2026-12-28",
   "PLZgEupNuQt8g": "2026-12-28",
   "PLC25LM0l6FJc": "2026-12-28",
-  "UCH5_L3ytGbBziX0CLuYdQ1Q": "2026-12-30",
+  "UCH5_L3ytGbBziX0CLuYdQ1Q": "2026-12-31",
   "PLEllA52veJRw": "2026-12-28",
   "PLJk1CW27La6g": "2026-12-28",
   "PLKRUNg-eLGAE": "2026-12-28",
@@ -43461,17 +43554,17 @@
   "UCQMyhrt92_8XM0KgZH6VnRg": "2026-12-31",
   "PLdlKFlwwYupo": "2026-12-28",
   "PLEYPfy94feSs": "2026-12-28",
-  "UCvQECJukTDE2i6aCoMnS-Vg": "2026-12-30",
+  "UCvQECJukTDE2i6aCoMnS-Vg": "2026-12-31",
   "PL5uULy4b0kV5g_iAsUdXiS7sSHztSPLeY": "2026-12-28",
   "PL5uULy4b0kV5CL46SafH946Ii3C6bD2iS": "2026-12-28",
   "PL5uULy4b0kV4vBHIIXs5sWLNNjRKw2Z4p": "2026-12-28",
-  "UCePDFpCr78_qmVtpoB1Axaw": "2026-12-30",
+  "UCePDFpCr78_qmVtpoB1Axaw": "2026-12-31",
   "PL5uULy4b0kV5t9BZof2l6UVflIu13BwNW": "2026-12-28",
   "PL5uULy4b0kV7OVV94RvVJTgFsnTBmnA3u": "2026-12-28",
-  "UC7WpOKbKfzOOnD0PyUN_SYg": "2026-12-30",
-  "UCrPOgNsUldOtQsTf9Kjlm_A": "2026-12-30",
+  "UC7WpOKbKfzOOnD0PyUN_SYg": "2026-12-31",
+  "UCrPOgNsUldOtQsTf9Kjlm_A": "2026-12-31",
   "PLvb2y26xK6Y6f5gMojYkhpX_wMfSGRiuo": "2026-12-28",
   "PLvb2y26xK6Y7lYfBYygmRDhUpIK_2FSbx": "2026-12-28",
-  "UCsXVk37bltHxD1rDPwtNM8Q": "2026-12-30"
+  "UCsXVk37bltHxD1rDPwtNM8Q": "2026-12-31"
  }
 }
