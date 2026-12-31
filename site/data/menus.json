@@ -868,7 +868,103 @@
     "bron": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Nellie_Tayloe_Ross"
    }
+  },
+  "2027-01-06": {
+   "thema": "cultuur",
+   "kijk": [
+    {
+     "id": "kd71c54cf052b60",
+     "bron": "Smarthistory",
+     "taal": "en",
+     "titel": "a Byzantine Koimesis, The Death of the Virgin",
+     "tekst": "Death of the Virgin, so-called Koimesis, 2nd half of the 10th century, partially gilded steatite, 13 x 11.2 x 1.5 cm (Kunsthistorisches Museum, Vienna) speakers: Dr. Evan Freeman, Assistant Professor of Humanities, Simon Fraser University and Dr. Alice Lynn…",
+     "min": 5,
+     "url": "https://www.youtube.com/watch?v=GoFiaMxOMdw",
+     "video": "GoFiaMxOMdw"
+    },
+    {
+     "id": "k6100e743daa410",
+     "bron": "Medieval Mindset",
+     "taal": "en",
+     "titel": "Why Medieval Samurai Were Raging Addicts",
+     "tekst": "Medieval samurai were such raging gambling addicts that they bet their armor, their horses, and even their family land on dice games. It got so bad that the shogun had to pass emergency laws to stop them. The samurai history we usually get is all honor and…",
+     "min": 18,
+     "url": "https://www.youtube.com/watch?v=NKm9KkvBNxM",
+     "video": "NKm9KkvBNxM"
+    },
+    {
+     "id": "ke050a1b61fb8b8",
+     "bron": "The National Gallery",
+     "taal": "en",
+     "titel": "Capturing the moment water turns to wine | National Gallery",
+     "tekst": "Witness how Christ's first miracle unfolds almost in slow motion, with every glance, gesture and movement drawing us closer to the exact moment water becomes wine. Join Curator Imogen Tedbury and Conservator Paul Ackroyd as they reveal how Mattia Preti…",
+     "min": 9,
+     "url": "https://www.youtube.com/watch?v=oLMAll078W4",
+     "video": "oLMAll078W4"
+    }
+   ],
+   "lees": [
+    {
+     "id": "l6e2f3248e91dfd",
+     "bron": "JSTOR Daily",
+     "taal": "en",
+     "titel": "Satish Gujral and the Making of Modern India",
+     "tekst": "The celebrated painter and architect transformed personal and collective trauma into a powerful body of work. The post Satish Gujral and the Making of Modern India appeared first on JSTOR Daily .",
+     "min": 5,
+     "url": "https://daily.jstor.org/satish-gujral-and-the-making-of-modern-india/"
+    },
+    {
+     "id": "lf67a1da66e367f",
+     "bron": "The Marginalian",
+     "taal": "en",
+     "titel": "The Art of Aimlessness: A Japanese Archery Master on How to Let Go of Yourself in Order to Lay Hold of Your Goal",
+     "tekst": "It is an admirable thing, exerting a disciplined effort along the vector of your dreams and desires. A rewarded thing, in a culture that has replaced religion with achievement as its chief distraction from mortality. But some of the things most worth having —…",
+     "min": 6,
+     "url": "https://www.themarginalian.org/2026/12/22/zen-archery/"
+    },
+    {
+     "id": "l8ec925e0a91854",
+     "bron": "The Public Domain Review",
+     "taal": "en",
+     "titel": "D. W. Griffith’s A Corner in Wheat (1909)",
+     "tekst": "D. W. Griffith’s moral tale of agricultural greed, borrowing from Frank Norris’ antimonopolist fictions.",
+     "min": 5,
+     "url": "https://publicdomainreview.org/collection/a-corner-in-wheat"
+    }
+   ],
+   "luister": [
+    {
+     "id": "l69bf73e3f43531",
+     "bron": "The Memory Palace",
+     "taal": "en",
+     "titel": "Nate's Favorite Episode of the 2026",
+     "tekst": "The Memory Palace is a proud member of Radiotopia from PRX. Radiotopia is a collective of independently owned and operated podcasts that’s a part of PRX, a not-for-profit public media company. If you’d like to directly support this show, you can make a…",
+     "min": 21
+    },
+    {
+     "id": "l945f47f2287db3",
+     "bron": "You're Wrong About",
+     "taal": "en",
+     "titel": "Mike Lives in a Downtown Hotel",
+     "tekst": "An announcement!Support us:Hear bonus episodes on PatreonDonate on PaypalBuy stickers, magnets, T-shirts and more Where else to find us: Sarah's other show, You Are Good Mike's other show, Maintenance Phase Support the show Learn more about your ad choices.…",
+     "min": 22
+    },
+    {
+     "id": "l8850c24e21cd02",
+     "bron": "The Great Women Artists",
+     "taal": "en",
+     "titel": "Gražina Subelytė and Simon Grant on Peggy Guggenheim",
+     "tekst": "Today on the GWA podcast, we're with curators Gražina Subelytė and Simon Grant at the Royal Academy's new exhibition: Peggy Guggenheim in London. Gražina Subelytė is the Curator at the Peggy Guggenheim Collection, and has previously staged incredible…",
+     "min": 38
+    }
+   ],
+   "weetje": {
+    "jaar": 2014,
+    "tekst": "The first episode of the documentary series Benefits Street aired on Channel 4, prompting discussion in the United Kingdom about welfare dependency.",
+    "bron": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Benefits_Street"
+   }
   }
  },
- "bijgewerkt": "2026-12-30T19:58:45.216Z"
+ "bijgewerkt": "2026-12-31T05:09:19.120Z"
 }

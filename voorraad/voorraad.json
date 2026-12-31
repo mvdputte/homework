@@ -11517,21 +11517,6 @@
    "datum": "2023-06-26T04:05:00.000Z",
    "min": 39
   },
-  "l69bf73e3f43531": {
-   "id": "l69bf73e3f43531",
-   "kaart": "luister",
-   "bronId": "luister:The Memory Palace",
-   "bron": "The Memory Palace",
-   "taal": "en",
-   "themas": [
-    "cultuur"
-   ],
-   "titel": "Nate's Favorite Episode of the 2026",
-   "url": "https://play.prx.org/listen?ge=prx_3_7a11a7da-641a-4fb8-bebf-6f3ab5162db4&uf=http%3A%2F%2Ffeeds.thememorypalace.us%2Fthememorypalace",
-   "tekst": "The Memory Palace is a proud member of Radiotopia from PRX. Radiotopia is a collective of independently owned and operated podcasts that’s a part of PRX, a not-for-profit public media company. If you’d like to directly support this show, you can make a…",
-   "datum": "2026-12-17T18:00:00.000Z",
-   "min": 21
-  },
   "lb07adb14f807ac": {
    "id": "lb07adb14f807ac",
    "kaart": "luister",
@@ -16649,21 +16634,6 @@
    "tekst": "The identity of an anonymous oarsman has long intrigued historians, but his inclusion may be more significant than his name. The post Who is the Black Man in Washington Crossing the Delaware? appeared first on JSTOR Daily .",
    "datum": "2026-12-23T14:45:00.000Z",
    "min": 8
-  },
-  "l6e2f3248e91dfd": {
-   "id": "l6e2f3248e91dfd",
-   "kaart": "lees",
-   "bronId": "lees:JSTOR Daily",
-   "bron": "JSTOR Daily",
-   "taal": "en",
-   "themas": [
-    "cultuur"
-   ],
-   "titel": "Satish Gujral and the Making of Modern India",
-   "url": "https://daily.jstor.org/satish-gujral-and-the-making-of-modern-india/",
-   "tekst": "The celebrated painter and architect transformed personal and collective trauma into a powerful body of work. The post Satish Gujral and the Making of Modern India appeared first on JSTOR Daily .",
-   "datum": "2026-12-18T14:38:00.000Z",
-   "min": 5
   },
   "l2941864d92a743": {
    "id": "l2941864d92a743",
@@ -32491,21 +32461,6 @@
    "datum": "",
    "min": 8
   },
-  "kd71c54cf052b60": {
-   "id": "kd71c54cf052b60",
-   "kaart": "kijk",
-   "bronId": "kijk:Smarthistory",
-   "bron": "Smarthistory",
-   "taal": "en",
-   "themas": [
-    "cultuur"
-   ],
-   "titel": "a Byzantine Koimesis, The Death of the Virgin",
-   "url": "https://www.youtube.com/watch?v=GoFiaMxOMdw",
-   "tekst": "Death of the Virgin, so-called Koimesis, 2nd half of the 10th century, partially gilded steatite, 13 x 11.2 x 1.5 cm (Kunsthistorisches Museum, Vienna) speakers: Dr. Evan Freeman, Assistant Professor of Humanities, Simon Fraser University and Dr. Alice Lynn…",
-   "datum": "2026-12-21T16:51:35.000Z",
-   "min": 5
-  },
   "kf97ece0fc2beec": {
    "id": "kf97ece0fc2beec",
    "kaart": "kijk",
@@ -41949,6 +41904,36 @@
    "datum": "2026-12-30T16:53:31.000Z",
    "min": 32,
    "vs": true
+  },
+  "l14faaf076ad41e": {
+   "id": "l14faaf076ad41e",
+   "kaart": "luister",
+   "bronId": "luister:Alle Geschiedenis Ooit",
+   "bron": "Alle Geschiedenis Ooit",
+   "taal": "nl",
+   "themas": [
+    "cultuur"
+   ],
+   "titel": "Eise Eisinga: planetariumbouwer en politiek vluchteling",
+   "url": "https://omny.fm/shows/alle-geschiedenis-ooit-grote-namen/eise-eisinga-planetariumbouwer-en-politiek-vluchteling",
+   "tekst": "Eise Eisinga kennen de meeste Nederlanders van zijn planetarium. Hij was de eenvoudige wolkammer die met minimale scholing en flink wat doorzettingsvermogen het universum naar het plafond van zijn woonkamer bracht en daar universele lof mee oogstte. Of nou…",
+   "datum": "2026-12-31T03:00:00.000Z",
+   "min": 33
+  },
+  "k692455715ccc62": {
+   "id": "k692455715ccc62",
+   "kaart": "kijk",
+   "bronId": "kijk:Company Man",
+   "bron": "Company Man",
+   "taal": "en",
+   "themas": [
+    "marketing"
+   ],
+   "titel": "Crumbl - The Rise and Fall?",
+   "url": "https://www.youtube.com/watch?v=ZdUlXQV7AmQ",
+   "tekst": "After years of rapid growth, the cookie store chain has been having some tough times. This video identifies some of the reasons behind the struggles. To submit ideas and vote on future topics:  Patreon:  Twitter:  A very special thanks to this wonderful group…",
+   "datum": "2026-12-30T19:00:03.000Z",
+   "min": 11
   }
  },
  "afgekeurd": {
@@ -42801,7 +42786,8 @@
   "l11d7e16df59626": "2026-12-30",
   "lc9e6a64b6a2399": "2026-12-30",
   "l8110ff9b3a9fd2": "2026-12-30",
-  "l770d70df5cd170": "2026-12-30"
+  "l770d70df5cd170": "2026-12-30",
+  "k23e8ca13aeda17": "2026-12-31"
  },
  "gebruikt": {
   "kb78269e5d68357": {
@@ -43139,6 +43125,42 @@
   "l611cf86e58aa58": {
    "dag": "2027-01-01",
    "reserve": true
+  },
+  "kd71c54cf052b60": {
+   "dag": "2027-01-06",
+   "reserve": false
+  },
+  "k6100e743daa410": {
+   "dag": "2027-01-06",
+   "reserve": true
+  },
+  "ke050a1b61fb8b8": {
+   "dag": "2027-01-06",
+   "reserve": true
+  },
+  "l6e2f3248e91dfd": {
+   "dag": "2027-01-06",
+   "reserve": false
+  },
+  "lf67a1da66e367f": {
+   "dag": "2027-01-06",
+   "reserve": true
+  },
+  "l8ec925e0a91854": {
+   "dag": "2027-01-06",
+   "reserve": true
+  },
+  "l69bf73e3f43531": {
+   "dag": "2027-01-06",
+   "reserve": false
+  },
+  "l945f47f2287db3": {
+   "dag": "2027-01-06",
+   "reserve": true
+  },
+  "l8850c24e21cd02": {
+   "dag": "2027-01-06",
+   "reserve": true
   }
  },
  "historie": [
@@ -43337,6 +43359,27 @@
    "thema": "geld",
    "bronId": "lees:Of Dollars and Data",
    "fav": false
+  },
+  {
+   "dag": "2027-01-06",
+   "kaart": "kijk",
+   "thema": "cultuur",
+   "bronId": "kijk:Smarthistory",
+   "fav": false
+  },
+  {
+   "dag": "2027-01-06",
+   "kaart": "lees",
+   "thema": "cultuur",
+   "bronId": "lees:JSTOR Daily",
+   "fav": false
+  },
+  {
+   "dag": "2027-01-06",
+   "kaart": "luister",
+   "thema": "cultuur",
+   "bronId": "luister:The Memory Palace",
+   "fav": false
   }
  ],
  "overzichten": {
@@ -43369,7 +43412,7 @@
   "UCJ24N4O0bP7LGLBDvye7oCA": "2026-12-30",
   "UCrdWRLq10OHuy7HmSckV3Vg": "2026-12-30",
   "UCvcEBQ0K3UsQ8bzWKHKQmbw": "2026-12-30",
-  "UCkCGANrihzExmu9QiqZpPlQ": "2026-12-30",
+  "UCkCGANrihzExmu9QiqZpPlQ": "2026-12-31",
   "UCZ4AMrDcNrfy3X6nsU8-rPg": "2026-12-30",
   "UCDXTQ8nWmx_EhZ2v-kp7QxA": "2026-12-30",
   "UCL8w_A8p8P1HWI3k6PR5Z6w": "2026-12-30",
@@ -43415,7 +43458,7 @@
   "PLKRUNg-eLGAE": "2026-12-28",
   "PLOGi5-fAu8bGPnAlodEUqikU-Udflr5md": "2026-12-28",
   "PLUCPc-R61w-s": "2026-12-28",
-  "UCQMyhrt92_8XM0KgZH6VnRg": "2026-12-30",
+  "UCQMyhrt92_8XM0KgZH6VnRg": "2026-12-31",
   "PLdlKFlwwYupo": "2026-12-28",
   "PLEYPfy94feSs": "2026-12-28",
   "UCvQECJukTDE2i6aCoMnS-Vg": "2026-12-30",
