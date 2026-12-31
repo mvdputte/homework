@@ -42069,6 +42069,21 @@
    "tekst": "“One of the main forms of communication we have is to ourself, inside our head. And for many of us, it's a really negative form of communication.” There's no one-size-fits-all approach to happiness, but according to Yale psychology professor Laurie Santos ,…",
    "datum": "2026-12-31T14:00:00.000Z",
    "min": 29
+  },
+  "l7bc928eeac2a19": {
+   "id": "l7bc928eeac2a19",
+   "kaart": "lees",
+   "bronId": "lees:The Marginalian",
+   "bron": "The Marginalian",
+   "taal": "en",
+   "themas": [
+    "literatuur"
+   ],
+   "titel": "C.S. Lewis on How to Structure the Days of a Creative Life and Train the Receptive Imagination",
+   "url": "https://www.themarginalian.org/2026/12/30/c-s-lewis-schedule/",
+   "tekst": "There are, in my experience, two fundaments of the creative life: putting yourself regularly in the path of wonder and getting out of your own way in order to receive what you encounter there. Wonder, like enchantment, is not something you can control or plan…",
+   "datum": "2026-12-30T17:13:49.000Z",
+   "min": 5
   }
  },
  "afgekeurd": {
@@ -42931,7 +42946,8 @@
   "ldcc8a79edd081e": "2026-12-31",
   "l4bd57a51c379eb": "2026-12-31",
   "l18da7cfda98cb7": "2026-12-31",
-  "l20a4e9b6533485": "2026-12-31"
+  "l20a4e9b6533485": "2026-12-31",
+  "l691eae5e6ceac5": "2026-12-31"
  },
  "gebruikt": {
   "kb78269e5d68357": {
