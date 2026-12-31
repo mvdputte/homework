@@ -42024,6 +42024,36 @@
    "tekst": "In 2025, Italian publisher Andrea Colamedici released a book by a little-known philosopher from Hong Kong. Critics praised it, newspapers interviewed its author and some called it the book of the year. There was just one catch: the author didn't exist.…",
    "datum": "2026-12-30T16:00:27.000Z",
    "min": 14
+  },
+  "l26c567c4172fad": {
+   "id": "l26c567c4172fad",
+   "kaart": "lees",
+   "bronId": "lees:The Conversation",
+   "bron": "The Conversation",
+   "taal": "en",
+   "themas": [
+    "maatschappij"
+   ],
+   "titel": "Across Russia and Ukraine, women are leading efforts to bring captured family members home",
+   "url": "https://theconversation.com/across-russia-and-ukraine-women-are-leading-efforts-to-bring-captured-family-members-home-297111",
+   "tekst": "Women in military families in Ukraine and Russia have advocated for the rights and welfare of captured soldiers since the start of the war.",
+   "datum": "2026-12-30T13:55:25.000Z",
+   "min": 5
+  },
+  "lad81930490c537": {
+   "id": "lad81930490c537",
+   "kaart": "lees",
+   "bronId": "lees:The Psychology of Your 20s",
+   "bron": "The Psychology of Your 20s",
+   "taal": "en",
+   "themas": [
+    "mindset"
+   ],
+   "titel": "Your year for failing as much as possible",
+   "url": "https://thepsychologyofyour20s.substack.com/p/your-year-for-failing-as-much-as",
+   "tekst": "it’s 2027, go make a fool of yourself",
+   "datum": "2026-12-31T09:24:29.000Z",
+   "min": 15
   }
  },
  "afgekeurd": {
@@ -42880,7 +42910,12 @@
   "k23e8ca13aeda17": "2026-12-31",
   "lc57091708b95cd": "2026-12-31",
   "l79f7df65e5b5d1": "2026-12-31",
-  "lcf618382698605": "2026-12-31"
+  "lcf618382698605": "2026-12-31",
+  "l869c518fbd01e1": "2026-12-31",
+  "l3e44a71fc7f63f": "2026-12-31",
+  "ldcc8a79edd081e": "2026-12-31",
+  "l4bd57a51c379eb": "2026-12-31",
+  "l18da7cfda98cb7": "2026-12-31"
  },
  "gebruikt": {
   "kb78269e5d68357": {
