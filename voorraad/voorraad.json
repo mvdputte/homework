@@ -42144,6 +42144,37 @@
    "tekst": "De start van een bewogen jaar 2026 was mijn eerste volledige beleggingsjaar. Een jaar waarin ik enorm veel heb bijgeleerd. Eigenlijk begon het al in…",
    "datum": "2027-01-01T08:52:41.000Z",
    "min": 5
+  },
+  "l126985cbbe1352": {
+   "id": "l126985cbbe1352",
+   "kaart": "lees",
+   "bronId": "lees:JSTOR Daily",
+   "bron": "JSTOR Daily",
+   "taal": "en",
+   "themas": [
+    "cultuur"
+   ],
+   "titel": "The Entangled World of Mangroves",
+   "url": "https://daily.jstor.org/the-entangled-world-of-mangroves/",
+   "tekst": "Rooted between land and sea, these extraordinary trees are as culturally significant as they are ecologically vital. The post The Entangled World of Mangroves appeared first on JSTOR Daily .",
+   "datum": "2027-01-01T14:44:00.000Z",
+   "min": 9
+  },
+  "lf957a31dcb3bb1": {
+   "id": "lf957a31dcb3bb1",
+   "kaart": "luister",
+   "bronId": "luister:So Money",
+   "bron": "So Money",
+   "taal": "en",
+   "themas": [
+    "geld"
+   ],
+   "titel": "Ask Farnoosh: How Much Do I Really Need to Save? (Encore)",
+   "url": "https://shows.acast.com/so-money-with-farnoosh-torabi-1/episodes/ask-farnoosh-how-much-do-i-really-need-to-save-encore",
+   "tekst": "This episode originally aired on October 16. New episodes start Tuesday, January 5. When does a bad shopping experience deserve a public callout? Farnoosh weighs in on Kelly Clarkson’s mechanical bird brouhaha and the responsibility that comes with an…",
+   "datum": "2027-01-01T15:28:21.000Z",
+   "min": 29,
+   "vs": true
   }
  },
  "afgekeurd": {
@@ -43009,7 +43040,8 @@
   "l20a4e9b6533485": "2026-12-31",
   "l691eae5e6ceac5": "2026-12-31",
   "l65c662a813d971": "2027-01-01",
-  "l3726835845d35f": "2027-01-01"
+  "l3726835845d35f": "2027-01-01",
+  "l330fd469220cb0": "2027-01-01"
  },
  "gebruikt": {
   "kb78269e5d68357": {
