@@ -964,7 +964,103 @@
     "bron": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Benefits_Street"
    }
+  },
+  "2027-01-07": {
+   "thema": "maatschappij",
+   "kijk": [
+    {
+     "id": "k2c9586f83402a6",
+     "bron": "WIRED",
+     "taal": "en",
+     "titel": "Alan Ritchson Answers The Internet’s Best Questions",
+     "tekst": "WIRED turns on dark mode as we hand-pick the very best Alan Ritchson questions from the internet. Is Alan Ritchson the most jacked Hollywood actor? What’s the most badass _Reacher_ scene? Could Alan Ritchson survive Jack Reacher? This is the WIRED…",
+     "min": 10,
+     "url": "https://www.youtube.com/watch?v=rKwH5GKkvkU",
+     "video": "rKwH5GKkvkU"
+    },
+    {
+     "id": "kc7fa58b330a3f5",
+     "bron": "Kurzgesagt",
+     "taal": "en",
+     "titel": "This AI Company Has No Shame",
+     "tekst": "Is AI Slop going to destroy kurzgesagt? Research, factchecking, human effort, creativity, love and time we continuously put into these videos help us improve with every new video we create. Having to learn from our mistakes and putting in extra effort to…",
+     "min": 6,
+     "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
+     "video": "_Jm620Z6wyo"
+    },
+    {
+     "id": "kfec8a3d612b442",
+     "bron": "Vox",
+     "taal": "en",
+     "titel": "Vancouverism, explained",
+     "tekst": "How much should a city’s design be determined by its natural environment versus urban planning? Is it possible to build a city to make its residents healthier? The city of Vancouver, British Columbia might hold the answers to these questions. Vancouver is…",
+     "min": 9,
+     "url": "https://www.youtube.com/watch?v=tFHOzuW8Fio",
+     "video": "tFHOzuW8Fio"
+    }
+   ],
+   "lees": [
+    {
+     "id": "led44b893537913",
+     "bron": "Big Think",
+     "taal": "en",
+     "titel": "AI is making everything sound the same",
+     "tekst": "The independent music streaming site Deezer uses its own AI detection technology to screen every song uploaded. On a busy day in June, it reported receiving about 90,000 tracks that no human wrote, played, or sang — more than half of all music uploaded. It…",
+     "min": 13,
+     "url": "https://bigthink.com/history-society/ai-is-making-everything-sound-the-same/"
+    },
+    {
+     "id": "l163a78f5a77d55",
+     "bron": "Noema",
+     "taal": "en",
+     "titel": "2027 Is Our Last Chance To Control AI",
+     "tekst": "The post 2027 Is Our Last Chance To Control AI appeared first on NOEMA .",
+     "min": 5,
+     "url": "https://www.noemamag.com/2027-is-our-last-chance-to-control-ai"
+    },
+    {
+     "id": "l500a80b95969f4",
+     "bron": "The Conversation Europe",
+     "taal": "en",
+     "titel": "Leaking urine when exercising is seen as a ‘fact of life’ for many women. It doesn’t have to be",
+     "tekst": "Running, sneezing, jumping or coughing can all cause stress urinary incontinence.",
+     "min": 6,
+     "url": "https://theconversation.com/leaking-urine-when-exercising-is-seen-as-a-fact-of-life-for-many-women-it-doesnt-have-to-be-299641"
+    }
+   ],
+   "luister": [
+    {
+     "id": "l4bd7e55a43c3b7",
+     "bron": "Radiolab",
+     "taal": "en",
+     "titel": "A Mother's Face",
+     "tekst": "Jonathan Fetter-Vorm grew up as an only child in Montana. He spent weekends with his parents fly-fishing on the great rivers of the West or hiking in Glacier National Park. In many ways, his childhood was idyllic, or at least unremarkable. But when he was in…",
+     "min": 28
+    },
+    {
+     "id": "l80c7daffe38f88",
+     "bron": "Today, Explained",
+     "taal": "en",
+     "titel": "I Can’t Believe It’s Not Animal Cruelty!",
+     "tekst": "California, a state known for regulating industry, has avoided cracking down on dairy farms over animal cruelty. A lawsuit is trying to change that. This episode is part of a series supported by Animal Charity Evaluators, which received a grant from…",
+     "min": 26
+    },
+    {
+     "id": "l4ab787c3b63c91",
+     "bron": "Throughline",
+     "taal": "en",
+     "titel": "Can the polygraph test really spot a lie?",
+     "tekst": "From dating shows to police interrogation rooms, the polygraph test has long been marketed as a way to detect deception. But can it really? And who decided we needed a truth machine in the first place? In this episode, a Throughline listener sends us on a…",
+     "min": 20
+    }
+   ],
+   "weetje": {
+    "jaar": 1955,
+    "tekst": "Marian Anderson became the first African-American to perform with the Metropolitan Opera in New York.",
+    "bron": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Marian_Anderson"
+   }
   }
  },
- "bijgewerkt": "2026-12-31T19:53:45.319Z"
+ "bijgewerkt": "2027-01-01T05:13:24.363Z"
 }

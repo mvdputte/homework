@@ -14685,21 +14685,6 @@
    "min": 34,
    "vs": true
   },
-  "l4bd7e55a43c3b7": {
-   "id": "l4bd7e55a43c3b7",
-   "kaart": "luister",
-   "bronId": "luister:Radiolab",
-   "bron": "Radiolab",
-   "taal": "en",
-   "themas": [
-    "maatschappij"
-   ],
-   "titel": "A Mother's Face",
-   "url": "https://www.radiolab.org/",
-   "tekst": "Jonathan Fetter-Vorm grew up as an only child in Montana. He spent weekends with his parents fly-fishing on the great rivers of the West or hiking in Glacier National Park. In many ways, his childhood was idyllic, or at least unremarkable. But when he was in…",
-   "datum": "2026-12-25T15:00:00.000Z",
-   "min": 28
-  },
   "lfc39b2e225c3a4": {
    "id": "lfc39b2e225c3a4",
    "kaart": "luister",
@@ -23571,21 +23556,6 @@
    "tekst": "What impact has Marques Brownlee (a.k.a. MKBHD) had on the internet? WIRED combs the web for data about Marques and presents all the information to him. Marques deep dives into the MKBHD YouTube channel, his Google footprint and some notable names he’s…",
    "datum": "2026-12-28T17:00:06.000Z",
    "min": 20
-  },
-  "k2c9586f83402a6": {
-   "id": "k2c9586f83402a6",
-   "kaart": "kijk",
-   "bronId": "kijk:WIRED",
-   "bron": "WIRED",
-   "taal": "en",
-   "themas": [
-    "maatschappij"
-   ],
-   "titel": "Alan Ritchson Answers The Internet’s Best Questions",
-   "url": "https://www.youtube.com/watch?v=rKwH5GKkvkU",
-   "tekst": "WIRED turns on dark mode as we hand-pick the very best Alan Ritchson questions from the internet. Is Alan Ritchson the most jacked Hollywood actor? What’s the most badass _Reacher_ scene? Could Alan Ritchson survive Jack Reacher? This is the WIRED…",
-   "datum": "2026-12-09T17:03:28.000Z",
-   "min": 10
   },
   "k903c3d67b6f2d4": {
    "id": "k903c3d67b6f2d4",
@@ -41784,21 +41754,6 @@
    "datum": "2026-12-30T10:00:00.000Z",
    "min": 27
   },
-  "led44b893537913": {
-   "id": "led44b893537913",
-   "kaart": "lees",
-   "bronId": "lees:Big Think",
-   "bron": "Big Think",
-   "taal": "en",
-   "themas": [
-    "maatschappij"
-   ],
-   "titel": "AI is making everything sound the same",
-   "url": "https://bigthink.com/history-society/ai-is-making-everything-sound-the-same/",
-   "tekst": "The independent music streaming site Deezer uses its own AI detection technology to screen every song uploaded. On a busy day in June, it reported receiving about 90,000 tracks that no human wrote, played, or sang — more than half of all music uploaded. It…",
-   "datum": "2026-12-26T17:00:00.000Z",
-   "min": 13
-  },
   "l108332e2f84654": {
    "id": "l108332e2f84654",
    "kaart": "lees",
@@ -42084,6 +42039,36 @@
    "tekst": "There are, in my experience, two fundaments of the creative life: putting yourself regularly in the path of wonder and getting out of your own way in order to receive what you encounter there. Wonder, like enchantment, is not something you can control or plan…",
    "datum": "2026-12-30T17:13:49.000Z",
    "min": 5
+  },
+  "la6d12bda426cfe": {
+   "id": "la6d12bda426cfe",
+   "kaart": "luister",
+   "bronId": "luister:Cautionary Tales",
+   "bron": "Cautionary Tales",
+   "taal": "en",
+   "themas": [
+    "geld"
+   ],
+   "titel": "Bless the Coal-black Hearts of the Broadway Critics (Classic)",
+   "url": "https://omny.fm/shows/cautionary-tales-with-tim-harford/bless-the-coal-black-hearts-of-the-broadway-critics-classic",
+   "tekst": "When Billy Joel agreed to let dance legend Twyla Tharp turn his songs into a Broadway musical it seemed like a surefire hit. But in previews, Movin’ Out was panned by the critics. It was soon headed for Broadway and was set to be an expensive and embarrassing…",
+   "datum": "2027-01-01T05:01:00.000Z",
+   "min": 35
+  },
+  "lf94d155166051d": {
+   "id": "lf94d155166051d",
+   "kaart": "lees",
+   "bronId": "lees:Stand The F*ck Out",
+   "bron": "Stand The F*ck Out",
+   "taal": "en",
+   "themas": [
+    "marketing"
+   ],
+   "titel": "B2B Positioning Consultants: Who to Hire, and When (By a Competitor)",
+   "url": "https://www.stfo.io/articles/b2b-positioning-consultants/",
+   "tekst": "Louis Grenier compares nine B2B positioning consultants, himself included: who each one is best for, what you get, how long it takes, and what it costs.",
+   "datum": "2026-12-31T00:00:00.000Z",
+   "min": 12
   }
  },
  "afgekeurd": {
@@ -43321,6 +43306,42 @@
   "l8850c24e21cd02": {
    "dag": "2027-01-06",
    "reserve": true
+  },
+  "k2c9586f83402a6": {
+   "dag": "2027-01-07",
+   "reserve": false
+  },
+  "kc7fa58b330a3f5": {
+   "dag": "2027-01-07",
+   "reserve": true
+  },
+  "kfec8a3d612b442": {
+   "dag": "2027-01-07",
+   "reserve": true
+  },
+  "led44b893537913": {
+   "dag": "2027-01-07",
+   "reserve": false
+  },
+  "l163a78f5a77d55": {
+   "dag": "2027-01-07",
+   "reserve": true
+  },
+  "l500a80b95969f4": {
+   "dag": "2027-01-07",
+   "reserve": true
+  },
+  "l4bd7e55a43c3b7": {
+   "dag": "2027-01-07",
+   "reserve": false
+  },
+  "l80c7daffe38f88": {
+   "dag": "2027-01-07",
+   "reserve": true
+  },
+  "l4ab787c3b63c91": {
+   "dag": "2027-01-07",
+   "reserve": true
   }
  },
  "historie": [
@@ -43540,6 +43561,27 @@
    "thema": "cultuur",
    "bronId": "luister:The Memory Palace",
    "fav": false
+  },
+  {
+   "dag": "2027-01-07",
+   "kaart": "kijk",
+   "thema": "maatschappij",
+   "bronId": "kijk:WIRED",
+   "fav": true
+  },
+  {
+   "dag": "2027-01-07",
+   "kaart": "lees",
+   "thema": "maatschappij",
+   "bronId": "lees:Big Think",
+   "fav": false
+  },
+  {
+   "dag": "2027-01-07",
+   "kaart": "luister",
+   "thema": "maatschappij",
+   "bronId": "luister:Radiolab",
+   "fav": true
   }
  ],
  "overzichten": {
@@ -43557,7 +43599,7 @@
   "UCwS7tk2pxX_PZQ5NtmnHgTA": "2026-12-31",
   "PLwg4AG1KkgLwv68sdgTCCK8F8OjhSjbMl": "2026-12-28",
   "PLwg4AG1KkgLwP5FuUIiVEy-ILMD23AN1v": "2026-12-28",
-  "UCftwRNsjfRo08xYE31tkiyw": "2026-12-31",
+  "UCftwRNsjfRo08xYE31tkiyw": "2027-01-01",
   "UC-eegKVWEgBCa4OzjnK_PtA": "2026-12-31",
   "UCFCEuCsyWP0YkP3CZ3Mr01Q": "2026-12-31",
   "UCEBb1b_L6zDS3xTUrIALZOw": "2026-12-31",
@@ -43576,7 +43618,7 @@
   "UCZ4AMrDcNrfy3X6nsU8-rPg": "2026-12-31",
   "UCDXTQ8nWmx_EhZ2v-kp7QxA": "2026-12-31",
   "UCL8w_A8p8P1HWI3k6PR5Z6w": "2026-12-31",
-  "UCLXo7UDZvByw2ixzpQCufnA": "2026-12-31",
+  "UCLXo7UDZvByw2ixzpQCufnA": "2027-01-01",
   "UCsooa4yRKGN_zEE8iknghZA": "2026-12-31",
   "PLJ8cMiYb3G5fR2kt0L4Nihvel4pEDw9od": "2026-12-28",
   "PLUFqSoVs7Hmg": "2026-12-28",
@@ -43603,7 +43645,7 @@
   "PLwxNMb28XmpckOvZZ_AZjD7WM2p9-6NBv": "2026-12-28",
   "UCWo4IA01TXzBeGJJKWHOG9g": "2026-12-31",
   "UCbzVRTkX3bzNZuBd9In4XyA": "2026-12-31",
-  "UCAuUUnT6oDeKwE6v1NGQxug": "2026-12-31",
+  "UCAuUUnT6oDeKwE6v1NGQxug": "2027-01-01",
   "UC-b3c7kxa5vU-bnmaROgvog": "2026-12-31",
   "PLe3qqz7JaEDM": "2026-12-28",
   "PLKJjVXNti6ec": "2026-12-28",
@@ -43621,7 +43663,7 @@
   "UCQMyhrt92_8XM0KgZH6VnRg": "2026-12-31",
   "PLdlKFlwwYupo": "2026-12-28",
   "PLEYPfy94feSs": "2026-12-28",
-  "UCvQECJukTDE2i6aCoMnS-Vg": "2026-12-31",
+  "UCvQECJukTDE2i6aCoMnS-Vg": "2027-01-01",
   "PL5uULy4b0kV5g_iAsUdXiS7sSHztSPLeY": "2026-12-28",
   "PL5uULy4b0kV5CL46SafH946Ii3C6bD2iS": "2026-12-28",
   "PL5uULy4b0kV4vBHIIXs5sWLNNjRKw2Z4p": "2026-12-28",
