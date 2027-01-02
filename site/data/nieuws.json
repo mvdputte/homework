@@ -1,26 +1,15 @@
 {
- "bijgewerkt": "2027-01-02T07:59:59.018Z",
+ "bijgewerkt": "2027-01-02T11:42:44.573Z",
  "artikels": [
   {
-   "id": "nf4356c74b3d349",
+   "id": "n404196747bbd7d",
    "bron": "VRT NWS",
    "taal": "nl",
    "regio": "België",
-   "titel": "Elena Voss duikt overal op, maar bestaat niet: waarom AI steeds dezelfde namen kiest",
-   "tekst": "Elena Voss, Elias Vermeer of Marcus Chen. Klinken die namen bekend in de oren? Dat kan, want het zijn veelvoorkomende namen die je krijgt als je een AI-chatbot vraagt om een…",
-   "url": "https://vrtnws.be/p.lObaK4Gao",
-   "datum": "2027-01-02T05:40:00.000Z",
-   "vers": true
-  },
-  {
-   "id": "na2c324bd1b5112",
-   "bron": "BBC World",
-   "taal": "en",
-   "regio": "Wereld",
-   "titel": "What we know about US and Israel's latest strikes on Iran",
-   "tekst": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
-   "datum": "2027-01-02T07:48:16.000Z",
+   "titel": "Waarom Turnhout niet rijker of groter is: de gevolgen van de mislukte fusie 50 jaar geleden",
+   "tekst": "50 jaar geleden mislukte de creatie van Groot-Turnhout omdat Beerse, Vosselaar en Oud-Turnhout protesteerden tegen een fusie met Turnhout. \"Een historische fout die de regio elk…",
+   "url": "https://vrtnws.be/p.JN4GAkOjZ",
+   "datum": "2027-01-02T07:55:25.000Z",
    "vers": true
   },
   {
@@ -35,58 +24,69 @@
    "vers": true
   },
   {
-   "id": "n84cea8c8d80886",
-   "bron": "VRT NWS",
-   "taal": "nl",
-   "regio": "België",
-   "titel": "Code geel aan de kust door storm Eric, tot 20 centimeter sneeuw in de Ardennen",
-   "tekst": "Het nieuwe jaar kent op weervlak een pittige start. Dat zegt weerman Bram Verbruggen. \"De kern van storm Eric trekt over Vlaanderen, en die gaat gekke dingen doen met de wind.\"…",
-   "url": "https://vrtnws.be/p.LNWq3KKNk",
-   "datum": "2027-01-01T13:27:13.000Z",
-   "vers": true
-  },
-  {
-   "id": "n20bab0e66f671c",
-   "bron": "NOS",
-   "taal": "nl",
-   "regio": "Nederland",
-   "titel": "Wekdienst 2/1: NK shorttrack en marathonschaatsen • Reünie van deelnemers Elfstedentocht",
-   "tekst": "Goedemorgen! Het eerste weekend van het nieuwe jaar begint met veel activiteiten op het ijs, zoals de Nederlandse Kampioenschappen shorttrack en marathonschaatsen. Eerst het weer:…",
-   "url": "https://nos.nl/l/2646153",
-   "datum": "2027-01-02T07:50:35.000Z",
-   "vers": true
-  },
-  {
-   "id": "n3f5d063eb529e9",
-   "bron": "Al Jazeera",
-   "taal": "en",
-   "regio": "Wereld",
-   "titel": "Condemn loudly, act never: Why the US gets away with striking Cuba",
-   "tekst": "China and Russia's reluctance to challenge Washington is giving Trump a free hand in Latin America.",
-   "url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba",
-   "datum": "2027-01-02T07:00:06.000Z",
-   "vers": true
-  },
-  {
-   "id": "n30c6cf7deaf486",
+   "id": "nf638e84dfc2821",
    "bron": "Deutsche Welle",
    "taal": "en",
    "regio": "Wereld",
-   "titel": "Severe storm washes out New Year celebrations across California",
-   "tekst": "A powerful storm battered California, triggering flash floods, mudslides, power outages and heavy snowfall. The extreme weather has also forced the unprecedented postponement of…",
-   "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176",
-   "datum": "2027-01-01T22:38:00.000Z",
+   "titel": "Iran retaliates after US, Israel launch new strikes",
+   "tekst": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf…",
+   "url": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504",
+   "datum": "2027-01-02T11:31:00.000Z",
    "vers": true
   },
   {
-   "id": "n20aa5cf030fb5a",
+   "id": "n8486e6b0bec8cf",
+   "bron": "VRT NWS",
+   "taal": "nl",
+   "regio": "België",
+   "titel": "Herdenkingskruis voor Guy uit Tienen dreigde te verdwijnen bij heraanleg van weg in Nederland, nu is familie opgespoord",
+   "tekst": "De Nederlandse provincie Limburg heeft de familie gevonden van een man uit Tienen die in 2003 om het leven kwam op de N276 tussen Susteren en Slek. De provincie zocht de…",
+   "url": "https://vrtnws.be/p.RaJKw0dBM",
+   "datum": "2027-01-02T10:55:05.000Z",
+   "vers": true
+  },
+  {
+   "id": "n2279a6c9197a4a",
+   "bron": "NOS",
+   "taal": "nl",
+   "regio": "Nederland",
+   "titel": "Vakbonden willen cao-afspraken maken over AI, werkgevers zijn voorzichtig",
+   "tekst": "Minder startersbanen, ontslagrondes en vaker met de computer werken; kunstmatige intelligentie (AI) krijgt in verschillende sectoren een steeds grotere rol op de werkvloer.…",
+   "url": "https://nos.nl/l/2646167",
+   "datum": "2027-01-02T11:33:04.000Z",
+   "vers": true
+  },
+  {
+   "id": "n4f8527a3d59ab6",
+   "bron": "Al Jazeera",
+   "taal": "en",
+   "regio": "Wereld",
+   "titel": "America’s military supremacy is exposing the limits of its power",
+   "tekst": "From Cuba to Iran, Washington is demonstrating its capacity to destroy, but not to secure the political outcomes it wants.",
+   "url": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power",
+   "datum": "2027-01-02T11:02:26.000Z",
+   "vers": true
+  },
+  {
+   "id": "n3e31e14a9a7557",
+   "bron": "BBC World",
+   "taal": "en",
+   "regio": "Wereld",
+   "titel": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "tekst": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+   "datum": "2027-01-01T18:18:02.000Z",
+   "vers": true
+  },
+  {
+   "id": "n3cd694789de660",
    "bron": "Bruzz",
    "taal": "nl",
    "regio": "België",
-   "titel": "Winkeliers kijken met gematigde verwachtingen naar start van de wintersolden",
-   "tekst": "De wintersolden gaan vandaag van start, met kortingen van gemiddeld 30 procent.",
-   "url": "https://www.bruzz.be/actua/samenleving/winkeliers-kijken-met-gematigde-verwachtingen-naar-start-van-de-wintersolden-2027-01-02",
-   "datum": "2027-01-02T07:34:48.000Z",
+   "titel": "Brandend voorwerp naar ingang metrostation Pannenhuis gegooid",
+   "tekst": "Het metrostation Pannenhuis in Laken was vrijdagavond een halfuur dicht nadat iemand een brandend voorwerp naar de ingang had gegooid. De MIVB dient klacht in.",
+   "url": "https://www.bruzz.be/actua/veiligheid/brandend-voorwerp-naar-ingang-metrostation-pannenhuis-gegooid-2027-01-02",
+   "datum": "2027-01-02T10:26:50.000Z",
    "vers": true
   }
  ],

@@ -42223,6 +42223,22 @@
    "datum": "2027-01-01T20:22:18.000Z",
    "min": 5,
    "vs": true
+  },
+  "lc14b11656ea184": {
+   "id": "lc14b11656ea184",
+   "kaart": "lees",
+   "bronId": "lees:Open Culture",
+   "bron": "Open Culture",
+   "taal": "en",
+   "themas": [
+    "cultuur",
+    "literatuur"
+   ],
+   "titel": "Stewart Brand’s List of 76 Books for Rebuilding Civilization",
+   "url": "https://www.openculture.com/2027/01/stewart-brands-list-76-books-for-rebuilding-civilization.html",
+   "tekst": "Note: With the passing of Stewart Brand, age 88, we’re resurfacing a post from our archive. It was originally published in November 2016. When the future looks dim, we can attend to the present with furious agency, spinning from task to task, forgetting for…",
+   "datum": "2027-01-02T08:25:41.000Z",
+   "min": 5
   }
  },
  "afgekeurd": {
@@ -43091,7 +43107,8 @@
   "l3726835845d35f": "2027-01-01",
   "l330fd469220cb0": "2027-01-01",
   "l9262820e16882b": "2027-01-01",
-  "lb91e7a3f68578e": "2027-01-01"
+  "lb91e7a3f68578e": "2027-01-01",
+  "lecff0faa65a20d": "2027-01-02"
  },
  "gebruikt": {
   "kb78269e5d68357": {
