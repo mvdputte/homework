@@ -1,15 +1,26 @@
 {
- "bijgewerkt": "2027-01-02T04:55:52.057Z",
+ "bijgewerkt": "2027-01-02T07:59:59.018Z",
  "artikels": [
   {
-   "id": "n84cea8c8d80886",
+   "id": "nf4356c74b3d349",
    "bron": "VRT NWS",
    "taal": "nl",
    "regio": "België",
-   "titel": "Code geel aan de kust door storm Eric, tot 20 centimeter sneeuw in de Ardennen",
-   "tekst": "Het nieuwe jaar kent op weervlak een pittige start. Dat zegt weerman Bram Verbruggen. \"De kern van storm Eric trekt over Vlaanderen, en die gaat gekke dingen doen met de wind.\"…",
-   "url": "https://vrtnws.be/p.LNWq3KKNk",
-   "datum": "2027-01-01T13:27:13.000Z",
+   "titel": "Elena Voss duikt overal op, maar bestaat niet: waarom AI steeds dezelfde namen kiest",
+   "tekst": "Elena Voss, Elias Vermeer of Marcus Chen. Klinken die namen bekend in de oren? Dat kan, want het zijn veelvoorkomende namen die je krijgt als je een AI-chatbot vraagt om een…",
+   "url": "https://vrtnws.be/p.lObaK4Gao",
+   "datum": "2027-01-02T05:40:00.000Z",
+   "vers": true
+  },
+  {
+   "id": "na2c324bd1b5112",
+   "bron": "BBC World",
+   "taal": "en",
+   "regio": "Wereld",
+   "titel": "What we know about US and Israel's latest strikes on Iran",
+   "tekst": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+   "datum": "2027-01-02T07:48:16.000Z",
    "vers": true
   },
   {
@@ -24,47 +35,36 @@
    "vers": true
   },
   {
-   "id": "nf203de9d8dd80a",
-   "bron": "BBC World",
-   "taal": "en",
-   "regio": "Wereld",
-   "titel": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-   "tekst": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
-   "datum": "2027-01-01T17:37:50.000Z",
-   "vers": true
-  },
-  {
-   "id": "n9edcf7feb635ac",
+   "id": "n84cea8c8d80886",
    "bron": "VRT NWS",
    "taal": "nl",
    "regio": "België",
-   "titel": "Illegale raveparty aan de gang in Doische (Namen): \"Nog steeds zo'n 1.000 feestvierders aanwezig\"",
-   "tekst": "Er zijn nog steeds bijna 1.000 feestvierders aanwezig op de illegale rave in de voormalige kruitfabriek in Doische, in de provincie Namen. Dat heeft burgemeester Pascal Jacquiez…",
-   "url": "https://vrtnws.be/p.43pP5xyKQ",
-   "datum": "2027-01-01T13:58:38.000Z",
+   "titel": "Code geel aan de kust door storm Eric, tot 20 centimeter sneeuw in de Ardennen",
+   "tekst": "Het nieuwe jaar kent op weervlak een pittige start. Dat zegt weerman Bram Verbruggen. \"De kern van storm Eric trekt over Vlaanderen, en die gaat gekke dingen doen met de wind.\"…",
+   "url": "https://vrtnws.be/p.LNWq3KKNk",
+   "datum": "2027-01-01T13:27:13.000Z",
    "vers": true
   },
   {
-   "id": "nc29ce95e2883c1",
-   "bron": "Al Jazeera",
-   "taal": "en",
-   "regio": "Wereld",
-   "titel": "US and Israel attack Iran again: What we know so far",
-   "tekst": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
-   "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
-   "datum": "2027-01-02T04:35:53.000Z",
-   "vers": true
-  },
-  {
-   "id": "nc046d1b89c8912",
+   "id": "n20bab0e66f671c",
    "bron": "NOS",
    "taal": "nl",
    "regio": "Nederland",
-   "titel": "Cuba geeft journalisten kijkje in aangevallen dronefabriek: 'Defensief bedoeld'",
-   "tekst": "Cuba heeft journalisten rondgeleid door de dronefabriek die deze week werd aangevallen door de VS. Het land gebruikte het bezoekje om te onderstrepen dat het wapentuig dat er…",
-   "url": "https://nos.nl/l/2646136",
-   "datum": "2027-01-01T21:34:52.000Z",
+   "titel": "Wekdienst 2/1: NK shorttrack en marathonschaatsen • Reünie van deelnemers Elfstedentocht",
+   "tekst": "Goedemorgen! Het eerste weekend van het nieuwe jaar begint met veel activiteiten op het ijs, zoals de Nederlandse Kampioenschappen shorttrack en marathonschaatsen. Eerst het weer:…",
+   "url": "https://nos.nl/l/2646153",
+   "datum": "2027-01-02T07:50:35.000Z",
+   "vers": true
+  },
+  {
+   "id": "n3f5d063eb529e9",
+   "bron": "Al Jazeera",
+   "taal": "en",
+   "regio": "Wereld",
+   "titel": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+   "tekst": "China and Russia's reluctance to challenge Washington is giving Trump a free hand in Latin America.",
+   "url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba",
+   "datum": "2027-01-02T07:00:06.000Z",
    "vers": true
   },
   {
@@ -79,14 +79,14 @@
    "vers": true
   },
   {
-   "id": "nfe504f0efffc69",
+   "id": "n20aa5cf030fb5a",
    "bron": "Bruzz",
    "taal": "nl",
    "regio": "België",
-   "titel": "Gemaskerde belagers lokken brandweer in hinderlaag en bekogelen brandweerwagen",
-   "tekst": "Gemaskerde belagers lokken brandweer in Brussel in hinderlaag op nieuwjaarsdag en bekogelen brandweerwagen",
-   "url": "https://www.bruzz.be/actua/veiligheid/gemaskerde-belagers-lokken-brandweer-hinderlaag-en-bekogelen-brandweerwagen-2027-01-01",
-   "datum": "2027-01-01T19:11:00.000Z",
+   "titel": "Winkeliers kijken met gematigde verwachtingen naar start van de wintersolden",
+   "tekst": "De wintersolden gaan vandaag van start, met kortingen van gemiddeld 30 procent.",
+   "url": "https://www.bruzz.be/actua/samenleving/winkeliers-kijken-met-gematigde-verwachtingen-naar-start-van-de-wintersolden-2027-01-02",
+   "datum": "2027-01-02T07:34:48.000Z",
    "vers": true
   }
  ],
