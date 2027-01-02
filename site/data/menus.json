@@ -1060,7 +1060,108 @@
     "bron": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Marian_Anderson"
    }
+  },
+  "2027-01-08": {
+   "thema": "geld",
+   "kijk": [
+    {
+     "id": "kafda4013a9e09d",
+     "bron": "Big Think",
+     "taal": "en",
+     "titel": "Lesson 9: Hack Your Employer's Tax-Advantaged Medical Accounts | Paula Pant",
+     "tekst": "",
+     "min": 5,
+     "url": "https://www.youtube.com/watch?v=Hz6d68KWklw",
+     "video": "Hz6d68KWklw"
+    },
+    {
+     "id": "ka5d237a82b547a",
+     "bron": "How Money Works",
+     "taal": "en",
+     "titel": "The Only Economic Variable That Matters (to most people)",
+     "tekst": "Ready to be seen? Check that appointment off your to-do list with my sponsor Zocdoc ✅ :  ----- Sign up for our FREE newsletter! -  Books we recommend -  Listen on Spotify -  ----- My Other Channel: @HowBusinessWorked @HowMoneyWorksUncut @De-Monetised Edited…",
+     "min": 14,
+     "url": "https://www.youtube.com/watch?v=-3FrLOvXHY8",
+     "video": "-3FrLOvXHY8",
+     "vs": true
+    },
+    {
+     "id": "kdfe4149c9c0dc3",
+     "bron": "Two Cents",
+     "taal": "en",
+     "titel": "The Secret Reason Everything Is Getting Worse",
+     "tekst": "Learn how to try Odoo at no cost for 15 days and book a meeting with an Odoo expert here:  Does it feel like all the businesses and products you love are getting... worse? There may be an economic reason for that. Two Cents is hosted by Philip Olson, CFP® and…",
+     "min": 12,
+     "url": "https://www.youtube.com/watch?v=JUjcoI1iOgU",
+     "video": "JUjcoI1iOgU",
+     "vs": true
+    }
+   ],
+   "lees": [
+    {
+     "id": "lbbd6df1021af07",
+     "bron": "Hot Girls Save Money",
+     "taal": "en",
+     "titel": "You Don’t Really Want to Move to the Country",
+     "tekst": "But You Probably Do Want This",
+     "min": 10,
+     "url": "https://hotgirlssavemoney.substack.com/p/you-dont-really-want-to-move-to-the"
+    },
+    {
+     "id": "l11939e57aaee80",
+     "bron": "Spaarvarkens",
+     "taal": "nl",
+     "titel": "Mijn eerste jaar als belegger",
+     "tekst": "De start van een bewogen jaar 2026 was mijn eerste volledige beleggingsjaar. Een jaar waarin ik enorm veel heb bijgeleerd. Eigenlijk begon het al in…",
+     "min": 5,
+     "url": "https://spaarvarkens.be/mijn-eerste-jaar-als-belegger"
+    },
+    {
+     "id": "l9f3baf9885b797",
+     "bron": "Katie Gatti Tassin",
+     "taal": "en",
+     "titel": "The “main street millionaire” theory of inequality and prosperity",
+     "tekst": "Can the 99% become the 1%?",
+     "min": 15,
+     "url": "https://www.katiegattitassin.com/p/the-main-street-millionaire-theory",
+     "vs": true
+    }
+   ],
+   "luister": [
+    {
+     "id": "l631cfc4f58a4d8",
+     "bron": "So Money",
+     "taal": "en",
+     "titel": "Make More Money in 2027: Negotiation Steps That Actually Work",
+     "tekst": "One of the best pieces of advice I ever got was this: you don’t get what you deserve, you get what you negotiate. It’s true, but for many of us — especially women — negotiating can feel loaded, intimidating, even risky. The fear of backlash is real. My guest…",
+     "min": 32,
+     "vs": true
+    },
+    {
+     "id": "lce972295d1cb8e",
+     "bron": "Cautionary Tales",
+     "taal": "en",
+     "titel": "Bowie, Jazz and the Unplayable Piano (Classic)",
+     "tekst": "It was the biggest concert of Keith Jarrett's career - but the pianist was in for a shock when he entered Koln's opera house. The only piano at the venue was a broken-down wreck. Should he risk humiliation and play anyway or simply walk out? The collaboration…",
+     "min": 30
+    },
+    {
+     "id": "l1fb73c82d1e879",
+     "bron": "Financial Feminist",
+     "taal": "en",
+     "titel": "millionaire mindset: taking risks",
+     "tekst": "Already know how to save but wondering how to go from six figures to seven? Download my free guide, How I Built My First $1M, and see the three things that took me from $100K to $1M in under two years. Visit ⁠⁠ and grab it today. If you’ve been quietly…",
+     "min": 30,
+     "vs": true
+    }
+   ],
+   "weetje": {
+    "jaar": 1735,
+    "tekst": "George Frideric Handel's opera Ariodante premiered at the Covent Garden Theatre in London.",
+    "bron": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/George_Frideric_Handel"
+   }
   }
  },
- "bijgewerkt": "2027-01-01T19:54:06.974Z"
+ "bijgewerkt": "2027-01-02T04:59:31.506Z"
 }

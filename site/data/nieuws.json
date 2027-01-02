@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2027-01-01T19:52:37.193Z",
+ "bijgewerkt": "2027-01-02T04:55:52.057Z",
  "artikels": [
   {
    "id": "n84cea8c8d80886",
@@ -10,17 +10,6 @@
    "tekst": "Het nieuwe jaar kent op weervlak een pittige start. Dat zegt weerman Bram Verbruggen. \"De kern van storm Eric trekt over Vlaanderen, en die gaat gekke dingen doen met de wind.\"…",
    "url": "https://vrtnws.be/p.LNWq3KKNk",
    "datum": "2027-01-01T13:27:13.000Z",
-   "vers": true
-  },
-  {
-   "id": "nf203de9d8dd80a",
-   "bron": "BBC World",
-   "taal": "en",
-   "regio": "Wereld",
-   "titel": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-   "tekst": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
-   "datum": "2027-01-01T17:37:50.000Z",
    "vers": true
   },
   {
@@ -35,6 +24,17 @@
    "vers": true
   },
   {
+   "id": "nf203de9d8dd80a",
+   "bron": "BBC World",
+   "taal": "en",
+   "regio": "Wereld",
+   "titel": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "tekst": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+   "datum": "2027-01-01T17:37:50.000Z",
+   "vers": true
+  },
+  {
    "id": "n9edcf7feb635ac",
    "bron": "VRT NWS",
    "taal": "nl",
@@ -46,36 +46,36 @@
    "vers": true
   },
   {
-   "id": "nc2e51ecb0f937c",
-   "bron": "NOS",
-   "taal": "nl",
-   "regio": "Nederland",
-   "titel": "Jaar na exit Maduro: oliedeals met VS, minder repressie, maar geen verkiezingen",
-   "tekst": "Voor Venezuela loopt een bewogen jaar ten einde. Dat begon met explosies in hoofdstad Caracas, in de vroege ochtend van 3 januari, de dag dat de VS president Maduro en zijn…",
-   "url": "https://nos.nl/l/2646127",
-   "datum": "2027-01-01T19:29:02.000Z",
-   "vers": true
-  },
-  {
-   "id": "nb20d74b738fb06",
-   "bron": "Deutsche Welle",
-   "taal": "en",
-   "regio": "Wereld",
-   "titel": "UN peacekeepers begin withdrawal from Lebanon amid security tensions",
-   "tekst": "The United Nations peacekeeping force in Lebanon has begun its phased withdrawal after nearly five decades. Some operations will continue until the end of 2027 to prevent an…",
-   "url": "https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302",
-   "datum": "2027-01-01T18:44:00.000Z",
-   "vers": true
-  },
-  {
-   "id": "n98cd493442ffd0",
+   "id": "nc29ce95e2883c1",
    "bron": "Al Jazeera",
    "taal": "en",
    "regio": "Wereld",
-   "titel": "Venezuelan opposition leader Machado calls for protests demanding elections",
-   "tekst": "Maria Corina Machado is seeking to pressure the country's interim government to commit to a presidential vote.",
-   "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections",
-   "datum": "2027-01-01T19:15:02.000Z",
+   "titel": "US and Israel attack Iran again: What we know so far",
+   "tekst": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+   "datum": "2027-01-02T04:35:53.000Z",
+   "vers": true
+  },
+  {
+   "id": "nc046d1b89c8912",
+   "bron": "NOS",
+   "taal": "nl",
+   "regio": "Nederland",
+   "titel": "Cuba geeft journalisten kijkje in aangevallen dronefabriek: 'Defensief bedoeld'",
+   "tekst": "Cuba heeft journalisten rondgeleid door de dronefabriek die deze week werd aangevallen door de VS. Het land gebruikte het bezoekje om te onderstrepen dat het wapentuig dat er…",
+   "url": "https://nos.nl/l/2646136",
+   "datum": "2027-01-01T21:34:52.000Z",
+   "vers": true
+  },
+  {
+   "id": "n30c6cf7deaf486",
+   "bron": "Deutsche Welle",
+   "taal": "en",
+   "regio": "Wereld",
+   "titel": "Severe storm washes out New Year celebrations across California",
+   "tekst": "A powerful storm battered California, triggering flash floods, mudslides, power outages and heavy snowfall. The extreme weather has also forced the unprecedented postponement of…",
+   "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176",
+   "datum": "2027-01-01T22:38:00.000Z",
    "vers": true
   },
   {

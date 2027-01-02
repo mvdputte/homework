@@ -24487,21 +24487,6 @@
    "datum": "2026-10-28T20:01:17.000Z",
    "min": 12
   },
-  "lbbd6df1021af07": {
-   "id": "lbbd6df1021af07",
-   "kaart": "lees",
-   "bronId": "lees:Hot Girls Save Money",
-   "bron": "Hot Girls Save Money",
-   "taal": "en",
-   "themas": [
-    "geld"
-   ],
-   "titel": "You Don’t Really Want to Move to the Country",
-   "url": "https://hotgirlssavemoney.substack.com/p/you-dont-really-want-to-move-to-the",
-   "tekst": "But You Probably Do Want This",
-   "datum": "2026-10-14T15:30:16.000Z",
-   "min": 10
-  },
   "l13a9b2bfe7ef1e": {
    "id": "l13a9b2bfe7ef1e",
    "kaart": "lees",
@@ -38203,21 +38188,6 @@
    "datum": "",
    "min": 16
   },
-  "kc8e099b3034a01": {
-   "id": "kc8e099b3034a01",
-   "kaart": "kijk",
-   "bronId": "kijk:TED",
-   "bron": "TED",
-   "taal": "en",
-   "themas": [
-    "romantiseren"
-   ],
-   "titel": "Eduardo Briceño: How to get better at the things you care about | TED",
-   "url": "https://www.youtube.com/watch?v=YKACzIrog24",
-   "tekst": "",
-   "datum": "",
-   "min": 11
-  },
   "kfff58c21f7d3a5": {
    "id": "kfff58c21f7d3a5",
    "kaart": "kijk",
@@ -38998,21 +38968,6 @@
    "tekst": "",
    "datum": "",
    "min": 6
-  },
-  "kafda4013a9e09d": {
-   "id": "kafda4013a9e09d",
-   "kaart": "kijk",
-   "bronId": "kijk:Big Think",
-   "bron": "Big Think",
-   "taal": "en",
-   "themas": [
-    "geld"
-   ],
-   "titel": "Lesson 9: Hack Your Employer's Tax-Advantaged Medical Accounts | Paula Pant",
-   "url": "https://www.youtube.com/watch?v=Hz6d68KWklw",
-   "tekst": "",
-   "datum": "",
-   "min": 5
   },
   "k36ae064d085a66": {
    "id": "k36ae064d085a66",
@@ -41814,22 +41769,6 @@
    "datum": "2026-12-30T19:00:00.000Z",
    "min": 26
   },
-  "l631cfc4f58a4d8": {
-   "id": "l631cfc4f58a4d8",
-   "kaart": "luister",
-   "bronId": "luister:So Money",
-   "bron": "So Money",
-   "taal": "en",
-   "themas": [
-    "geld"
-   ],
-   "titel": "Make More Money in 2027: Negotiation Steps That Actually Work",
-   "url": "https://shows.acast.com/so-money-with-farnoosh-torabi-1/episodes/make-more-money-in-2027-negotiation-steps-that-actually-work",
-   "tekst": "One of the best pieces of advice I ever got was this: you don’t get what you deserve, you get what you negotiate. It’s true, but for many of us — especially women — negotiating can feel loaded, intimidating, even risky. The fear of backlash is real. My guest…",
-   "datum": "2026-12-30T16:53:31.000Z",
-   "min": 32,
-   "vs": true
-  },
   "l14faaf076ad41e": {
    "id": "l14faaf076ad41e",
    "kaart": "luister",
@@ -42206,6 +42145,84 @@
    "tekst": "The start of a new year tends to occasion reflections on the one just ended, difficult though it can be to recall what actually happened over the last twelve months. If our view of our own recent past gets so hazy so quickly, what hope do we have to perceive…",
    "datum": "2027-01-01T18:02:09.000Z",
    "min": 10
+  },
+  "l1086dcac2c64c1": {
+   "id": "l1086dcac2c64c1",
+   "kaart": "luister",
+   "bronId": "luister:Planet Money",
+   "bron": "Planet Money",
+   "taal": "en",
+   "themas": [
+    "geld"
+   ],
+   "titel": "AI is killing the web. What’s coming next?",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6082857/ai-shopify-npr-reddit-search",
+   "tekst": "The web as we know it is facing an existential threat. We talk to three businesses on the frontlines: Reddit, Shopify, and our very own NPR. A lot of people aren’t clicking through to websites anymore. They just read the AI summaries. That’s killing the…",
+   "datum": "2027-01-01T22:00:00.000Z",
+   "min": 27,
+   "vs": true
+  },
+  "l39d08f20374731": {
+   "id": "l39d08f20374731",
+   "kaart": "luister",
+   "bronId": "luister:Planet Money",
+   "bron": "Planet Money",
+   "taal": "en",
+   "themas": [
+    "geld"
+   ],
+   "titel": "Jerome Powell and the Future of Fed Independence",
+   "url": "https://www.npr.org/2026/05/15/nx-s1-5823832/jerome-powell-federal-reserve-term-end-future",
+   "tekst": "If you have a credit card, hope to buy a house, or just want stable grocery prices – let’s talk about the future of Fed independence! It’s impossibly important for the Federal Reserve to steer monetary policy without political interference – an ideal pushed…",
+   "datum": "2026-05-15T19:59:43.000Z",
+   "min": 29,
+   "vs": true
+  },
+  "kb1308bc55b1967": {
+   "id": "kb1308bc55b1967",
+   "kaart": "kijk",
+   "bronId": "kijk:Vox",
+   "bron": "Vox",
+   "taal": "en",
+   "themas": [
+    "maatschappij"
+   ],
+   "titel": "The paradox of Latino ICE agents",
+   "url": "https://www.youtube.com/watch?v=X9hUgEy__ZE",
+   "tekst": "",
+   "datum": "",
+   "min": 10
+  },
+  "k96cc89b3531737": {
+   "id": "k96cc89b3531737",
+   "kaart": "kijk",
+   "bronId": "kijk:TED",
+   "bron": "TED",
+   "taal": "en",
+   "themas": [
+    "cultuur"
+   ],
+   "titel": "Why I Create Art That Vanishes | Azusa Murakami | TED",
+   "url": "https://www.youtube.com/watch?v=DanhRCLSFxw",
+   "tekst": "Nothing lasts forever. Azusa Murakami, one half of the artist duo AA Murakami, makes work that's designed to disappear. Using delicate materials like fog, bubbles and plasma, the duo draws on the Japanese idea of the beauty of impermanence — the belief that…",
+   "datum": "2027-01-01T16:00:08.000Z",
+   "min": 9
+  },
+  "lfaef5db647e68d": {
+   "id": "lfaef5db647e68d",
+   "kaart": "lees",
+   "bronId": "lees:A Wealth of Common Sense",
+   "bron": "A Wealth of Common Sense",
+   "taal": "en",
+   "themas": [
+    "geld"
+   ],
+   "titel": "The Math of Paying Off Your Debt vs. Investing in Stocks",
+   "url": "https://awealthofcommonsense.com/2027/01/the-math-of-paying-off-your-debt-vs-investing-in-stocks/",
+   "tekst": "Should someone in their 20s pay off student loans early? What about someone with a mortgage in their 30s? The post The Math of Paying Off Your Debt vs. Investing in Stocks appeared first on A Wealth of Common Sense. ...",
+   "datum": "2027-01-01T20:22:18.000Z",
+   "min": 5,
+   "vs": true
   }
  },
  "afgekeurd": {
@@ -43484,6 +43501,42 @@
   "l4ab787c3b63c91": {
    "dag": "2027-01-07",
    "reserve": true
+  },
+  "kafda4013a9e09d": {
+   "dag": "2027-01-08",
+   "reserve": false
+  },
+  "ka5d237a82b547a": {
+   "dag": "2027-01-08",
+   "reserve": true
+  },
+  "kdfe4149c9c0dc3": {
+   "dag": "2027-01-08",
+   "reserve": true
+  },
+  "lbbd6df1021af07": {
+   "dag": "2027-01-08",
+   "reserve": false
+  },
+  "l11939e57aaee80": {
+   "dag": "2027-01-08",
+   "reserve": true
+  },
+  "l9f3baf9885b797": {
+   "dag": "2027-01-08",
+   "reserve": true
+  },
+  "l631cfc4f58a4d8": {
+   "dag": "2027-01-08",
+   "reserve": false
+  },
+  "lce972295d1cb8e": {
+   "dag": "2027-01-08",
+   "reserve": true
+  },
+  "l1fb73c82d1e879": {
+   "dag": "2027-01-08",
+   "reserve": true
   }
  },
  "historie": [
@@ -43724,6 +43777,27 @@
    "thema": "maatschappij",
    "bronId": "luister:Radiolab",
    "fav": true
+  },
+  {
+   "dag": "2027-01-08",
+   "kaart": "kijk",
+   "thema": "geld",
+   "bronId": "kijk:Big Think",
+   "fav": true
+  },
+  {
+   "dag": "2027-01-08",
+   "kaart": "lees",
+   "thema": "geld",
+   "bronId": "lees:Hot Girls Save Money",
+   "fav": true
+  },
+  {
+   "dag": "2027-01-08",
+   "kaart": "luister",
+   "thema": "geld",
+   "bronId": "luister:So Money",
+   "fav": false
   }
  ],
  "overzichten": {
@@ -43753,15 +43827,15 @@
   "PLvNzkdF9bE1neFSKbEC8lgK9QlTF3r466": "2026-12-28",
   "UCz2iUx-Imr6HgDC3zAFpjOw": "2027-01-01",
   "UChz6WQKErGIiqcvy4ne0oUg": "2027-01-01",
-  "UCJ24N4O0bP7LGLBDvye7oCA": "2027-01-01",
+  "UCJ24N4O0bP7LGLBDvye7oCA": "2027-01-02",
   "UCrdWRLq10OHuy7HmSckV3Vg": "2027-01-01",
   "UCvcEBQ0K3UsQ8bzWKHKQmbw": "2027-01-01",
   "UCkCGANrihzExmu9QiqZpPlQ": "2027-01-01",
   "UCZ4AMrDcNrfy3X6nsU8-rPg": "2027-01-01",
   "UCDXTQ8nWmx_EhZ2v-kp7QxA": "2027-01-01",
   "UCL8w_A8p8P1HWI3k6PR5Z6w": "2027-01-01",
-  "UCLXo7UDZvByw2ixzpQCufnA": "2027-01-01",
-  "UCsooa4yRKGN_zEE8iknghZA": "2027-01-01",
+  "UCLXo7UDZvByw2ixzpQCufnA": "2027-01-02",
+  "UCsooa4yRKGN_zEE8iknghZA": "2027-01-02",
   "PLJ8cMiYb3G5fR2kt0L4Nihvel4pEDw9od": "2026-12-28",
   "PLUFqSoVs7Hmg": "2026-12-28",
   "PLJicmE8fK0EgaT9PaLkW977tUpmUXtnAa": "2026-12-28",
@@ -43787,7 +43861,7 @@
   "PLwxNMb28XmpckOvZZ_AZjD7WM2p9-6NBv": "2026-12-28",
   "UCWo4IA01TXzBeGJJKWHOG9g": "2027-01-01",
   "UCbzVRTkX3bzNZuBd9In4XyA": "2027-01-01",
-  "UCAuUUnT6oDeKwE6v1NGQxug": "2027-01-01",
+  "UCAuUUnT6oDeKwE6v1NGQxug": "2027-01-02",
   "UC-b3c7kxa5vU-bnmaROgvog": "2027-01-01",
   "PLe3qqz7JaEDM": "2026-12-28",
   "PLKJjVXNti6ec": "2026-12-28",
